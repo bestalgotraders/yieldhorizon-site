@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="google-site-verification" content="a3FlorYSWCycxmzliUyoq9D8Xn_gl-4Q_AoISuI7yO8" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="canonical" href="https://yieldhorizonhospitality.net/article-how-to-price-your-airbnb.html" />
+<meta property="og:title" content="How to Price Your Airbnb: A Revenue Manager's Framework — Yield Horizon Hospitality">
+<meta property="og:description" content="A professional revenue manager's framework for pricing your Airbnb or vacation rental. Learn seasonal calibration, comp-set benchmarking, demand signals, and the experience premium model.">
+<meta property="og:url" content="https://yieldhorizonhospitality.net/article-how-to-price-your-airbnb.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Yield Horizon Hospitality">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Price Your Airbnb: A Revenue Manager's Framework — Yield Horizon Hospitality">
+<meta name="twitter:description" content="A professional revenue manager's framework for pricing your Airbnb or vacation rental. Learn seasonal calibration, comp-set benchmarking, demand signals, and the experience premium model.">
+<title>How to Price Your Airbnb: A Revenue Manager's Framework — Yield Horizon Hospitality</title>
+<meta name="description" content="A professional revenue manager's framework for pricing your Airbnb or vacation rental. Learn seasonal calibration, comp-set benchmarking, demand signals, and the experience premium model.">
+<meta name="keywords" content="airbnb pricing, how to price airbnb, vacation rental pricing strategy, STR pricing, airbnb rate strategy, revenue management, dynamic pricing airbnb">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0D1E3C; --navy-mid: #162847; --gold: #B8963E; --gold-lt: #D4AE5A;
+    --gold-dim: #7A6128; --slate: #4A5568; --slate-lt: #718096;
+    --ivory: #F5F3EE; --ivory-dark: #EDE8DF; --white: #FFFFFF; --text-body: #2D3748;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body { font-family: 'DM Sans', sans-serif; background: var(--ivory); color: var(--text-body); overflow-x: hidden; }
+  body::before {
+    content: ''; position: fixed; inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none; z-index: 0; opacity: 0.5;
+  }
+
+  /* ── NAV ── */
+  nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 1.25rem 4rem; background: rgba(13,30,60,0.97); border-bottom: 1px solid rgba(184,150,62,0.2); backdrop-filter: blur(12px); }
+  .nav-logo { display: flex; flex-direction: column; gap: 2px; }
+  .nav-logo a { text-decoration: none; }
+  .nav-logo-name { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 1.1rem; color: var(--white); letter-spacing: 0.06em; text-transform: uppercase; }
+  .nav-logo-sub { font-family: 'DM Mono', monospace; font-size: 0.58rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); }
+  .nav-links { display: flex; gap: 2.5rem; list-style: none; align-items: center; }
+  .nav-links a { font-family: 'DM Mono', monospace; font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.6); text-decoration: none; transition: color 0.3s; }
+  .nav-links a:hover { color: var(--gold); }
+  .nav-links a.active { color: var(--gold); }
+  .nav-cta { background: var(--gold) !important; color: var(--navy) !important; padding: 0.55rem 1.4rem; font-weight: 500; }
+  .nav-cta:hover { background: var(--gold-lt) !important; color: var(--navy) !important; }
+  .nav-hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; z-index: 201; }
+  .nav-hamburger span { width: 22px; height: 1.5px; background: var(--white); }
+
+  /* ── ARTICLE HERO ── */
+  .article-hero {
+    padding: 8rem 4rem 3rem; background: var(--navy); position: relative; overflow: hidden;
+  }
+  .article-hero::before {
+    content: ''; position: absolute; inset: 0;
+    background-image: repeating-linear-gradient(90deg, rgba(255,255,255,0.02) 0px, rgba(255,255,255,0.02) 1px, transparent 1px, transparent 60px),
+      repeating-linear-gradient(0deg, rgba(255,255,255,0.02) 0px, rgba(255,255,255,0.02) 1px, transparent 1px, transparent 60px);
+  }
+  .article-hero-inner { max-width: 760px; margin: 0 auto; position: relative; z-index: 1; }
+  .article-meta { display: flex; gap: 2rem; align-items: center; margin-bottom: 1.5rem; }
+  .article-category {
+    font-family: 'DM Mono', monospace; font-size: 0.62rem; letter-spacing: 0.18em;
+    text-transform: uppercase; color: var(--gold); background: rgba(184,150,62,0.12);
+    padding: 0.35rem 0.9rem;
+  }
+  .article-date { font-family: 'DM Mono', monospace; font-size: 0.62rem; letter-spacing: 0.1em; color: rgba(255,255,255,0.4); }
+  .article-hero h1 {
+    font-family: 'Cormorant Garamond', serif; font-weight: 600;
+    font-size: 2.8rem; line-height: 1.15; color: var(--white); margin-bottom: 1rem;
+  }
+  .article-hero .subtitle {
+    font-family: 'DM Sans', sans-serif; font-size: 1.05rem; line-height: 1.7;
+    color: rgba(255,255,255,0.55); max-width: 600px;
+  }
+  .article-hero .gold-line { width: 80px; height: 2px; background: var(--gold); margin: 1.5rem 0; }
+
+  /* ── ARTICLE BODY ── */
+  .article-body { max-width: 720px; margin: 0 auto; padding: 3rem 2rem 4rem; position: relative; z-index: 1; }
+  .article-body h2 {
+    font-family: 'Cormorant Garamond', serif; font-weight: 600;
+    font-size: 1.7rem; color: var(--navy); margin: 2.5rem 0 0.8rem;
+    padding-top: 1.5rem; border-top: 1px solid var(--ivory-dark);
+  }
+  .article-body h2:first-of-type { border-top: none; padding-top: 0; }
+  .article-body h3 {
+    font-family: 'DM Sans', sans-serif; font-weight: 600;
+    font-size: 1.1rem; color: var(--navy); margin: 1.8rem 0 0.6rem;
+  }
+  .article-body p {
+    font-size: 1rem; line-height: 1.85; color: var(--text-body); margin-bottom: 1.2rem;
+  }
+  .article-body ul, .article-body ol { margin: 0.8rem 0 1.2rem 1.5rem; }
+  .article-body li { font-size: 1rem; line-height: 1.8; color: var(--text-body); margin-bottom: 0.5rem; }
+  .article-body strong { color: var(--navy); }
+  .pullquote {
+    font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-style: italic;
+    line-height: 1.6; color: var(--navy); border-left: 3px solid var(--gold);
+    padding: 0.8rem 0 0.8rem 1.5rem; margin: 2rem 0;
+  }
+  .key-concept {
+    background: var(--ivory-dark); padding: 1.5rem 1.8rem; margin: 1.5rem 0;
+    border-left: 3px solid var(--gold);
+  }
+  .key-concept p { margin-bottom: 0.6rem; }
+  .key-concept p:last-child { margin-bottom: 0; }
+  .key-concept .concept-label {
+    font-family: 'DM Mono', monospace; font-size: 0.65rem; letter-spacing: 0.15em;
+    text-transform: uppercase; color: var(--gold); margin-bottom: 0.5rem; display: block;
+  }
+
+  /* ── CTA BOX ── */
+  .article-cta {
+    background: var(--navy); padding: 2.5rem; margin: 2.5rem 0; text-align: center;
+    position: relative; overflow: hidden;
+  }
+  .article-cta::before {
+    content: ''; position: absolute; inset: 0;
+    background-image: repeating-linear-gradient(90deg, rgba(255,255,255,0.015) 0px, rgba(255,255,255,0.015) 1px, transparent 1px, transparent 60px),
+      repeating-linear-gradient(0deg, rgba(255,255,255,0.015) 0px, rgba(255,255,255,0.015) 1px, transparent 1px, transparent 60px);
+  }
+  .article-cta * { position: relative; z-index: 1; }
+  .article-cta .cta-label {
+    font-family: 'DM Mono', monospace; font-size: 0.6rem; letter-spacing: 0.18em;
+    text-transform: uppercase; color: var(--gold); margin-bottom: 0.8rem;
+  }
+  .article-cta h3 {
+    font-family: 'Cormorant Garamond', serif; font-weight: 600;
+    font-size: 1.5rem; color: var(--white); margin: 0 0 0.6rem;
+  }
+  .article-cta p { color: rgba(255,255,255,0.6); font-size: 0.9rem; line-height: 1.6; margin-bottom: 1.2rem; }
+  .article-cta a {
+    display: inline-block; font-family: 'DM Mono', monospace; font-size: 0.72rem;
+    letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none;
+    background: var(--gold); color: var(--navy); padding: 0.8rem 2rem;
+    transition: background 0.3s;
+  }
+  .article-cta a:hover { background: var(--gold-lt); }
+
+  /* ── AUTHOR ── */
+  .article-author {
+    display: flex; gap: 1.2rem; align-items: center; padding: 2rem 0;
+    border-top: 1px solid var(--ivory-dark); margin-top: 2rem;
+  }
+  .author-avatar {
+    width: 50px; height: 50px; background: var(--navy); border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 1.2rem; color: var(--gold);
+  }
+  .author-info .author-name { font-weight: 600; color: var(--navy); font-size: 0.95rem; }
+  .author-info .author-title { font-size: 0.8rem; color: var(--slate-lt); line-height: 1.5; }
+
+  /* ── RELATED ── */
+  .related { background: var(--ivory-dark); padding: 3rem 2rem; margin-top: 2rem; }
+  .related-inner { max-width: 720px; margin: 0 auto; }
+  .related .label { margin-bottom: 1rem; display: block; }
+  .related h3 { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 1.3rem; color: var(--navy); margin-bottom: 1.5rem; }
+  .related-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+  .related-card {
+    background: var(--white); padding: 1.5rem; text-decoration: none; transition: transform 0.3s;
+  }
+  .related-card:hover { transform: translateY(-2px); }
+  .related-card .card-cat { font-family: 'DM Mono', monospace; font-size: 0.58rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.4rem; }
+  .related-card .card-title { font-family: 'DM Sans', sans-serif; font-weight: 600; font-size: 0.95rem; color: var(--navy); line-height: 1.4; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--navy); padding: 3rem 4rem; text-align: center;
+    font-family: 'DM Mono', monospace; font-size: 0.65rem; letter-spacing: 0.1em;
+    color: rgba(255,255,255,0.35);
+  }
+  footer a { color: var(--gold); text-decoration: none; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 768px) {
+    nav { padding: 1rem 1.5rem; }
+    .nav-links { display: none; }
+    .nav-links.nav-open {
+      display: flex; flex-direction: column; position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0; background: rgba(13,30,60,0.98);
+      z-index: 200; justify-content: flex-start; align-items: center; gap: 2rem; padding: 7rem 2rem 3rem;
+    }
+    .nav-links.nav-open a { font-size: 1rem; color: rgba(255,255,255,0.7); }
+    .nav-links.nav-open .nav-cta { color: #0D1E3C !important; background: #B8963E; padding: 0.8rem 2rem; font-size: 0.8rem; }
+    .nav-hamburger { display: flex; }
+    .article-hero { padding: 6rem 1.5rem 2rem; }
+    .article-hero h1 { font-size: 1.9rem; }
+    .article-body { padding: 2rem 1.5rem 3rem; }
+    .related-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ── NEWSLETTER CTA (YIELD HORIZON BRIEFING) ───────────────── */
+  .briefing-cta {
+    background: var(--navy);
+    padding: 4rem 2rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .briefing-cta::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(184,150,62,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(184,150,62,0.04) 1px, transparent 1px);
+    background-size: 60px 60px;
+    pointer-events: none;
+  }
+  .briefing-inner {
+    max-width: 720px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+    text-align: center;
+  }
+  .briefing-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.25rem;
+    display: block;
+  }
+  .briefing-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300;
+    font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+    line-height: 1.15;
+    color: var(--white);
+    letter-spacing: -0.01em;
+    margin-bottom: 1.5rem;
+  }
+  .briefing-title em {
+    font-style: italic;
+    color: var(--gold);
+  }
+  .briefing-body {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.98rem;
+    font-weight: 300;
+    line-height: 1.75;
+    color: rgba(255,255,255,0.65);
+    margin: 0 auto 2rem;
+    max-width: 580px;
+  }
+  .briefing-button {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--navy) !important;
+    font-family: 'DM Mono', monospace;
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    padding: 1rem 2.5rem;
+    text-decoration: none;
+    transition: background 0.2s;
+  }
+  .briefing-button:hover {
+    background: var(--gold-lt, #D4AE5A);
+  }
+  .briefing-disclaimer {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.62rem;
+    letter-spacing: 0.1em;
+    color: rgba(255,255,255,0.35);
+    margin-top: 1.5rem;
+  }
+  @media (max-width: 768px) {
+    .briefing-cta { padding: 3rem 1.5rem; }
+  }
+
+</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S5X9DRGJ10"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag("js", new Date());
+  gtag("config", "G-S5X9DRGJ10");
+</script>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">
+    <a href="index.html">
+      <div class="nav-logo-name">Yield Horizon</div>
+      <div class="nav-logo-sub">Hospitality Intelligence</div>
+    </a>
+  </div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="intelligence.html">Intelligence</a></li>
+    <li><a href="journal.html" class="active">Journal</a></li>
+    <li><a href="about.html">Methodology</a></li>
+    <li><a href="index.html#contact" class="nav-cta">Request an Audit</a></li>
+  </ul>
+  <div class="nav-hamburger" onclick="document.querySelector('.nav-links').classList.toggle('nav-open')">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="article-hero">
+  <div class="article-hero-inner">
+    <div class="article-meta">
+      <span class="article-category">Rate Architecture</span>
+      <span class="article-date">March 2026</span>
+    </div>
+    <h1>How to Price Your Airbnb: A Revenue Manager's Framework</h1>
+    <div class="gold-line"></div>
+    <p class="subtitle">Most independent operators set rates by instinct and leave 18-34% of addressable revenue unrealized annually. Here is a better approach — the same methodology used by institutional hotel operators, adapted for independent properties.</p>
+  </div>
+</header>
+
+<!-- ARTICLE -->
+<article class="article-body">
+
+  <p>If you are reading this, you have probably already Googled "how to price my Airbnb" and encountered the same advice: check your competition, adjust for seasonality, and use a dynamic pricing tool. That advice is not wrong. It is incomplete. It skips the framework that makes those individual tactics work as a system.</p>
+
+  <p>For the past two decades, I have worked in hospitality revenue management — the discipline of maximizing revenue from perishable inventory. Hotel rooms, like airline seats, expire at midnight. An unsold room on March 15 cannot be sold on March 16. This fundamental reality demands a pricing approach that is forward-looking, data-informed, and continuously calibrated.</p>
+
+  <p>What follows is not a quick tip or a pricing hack. It is the framework I use — adapted from institutional revenue management systems — to help independent property operators build what we call a <strong>rate architecture</strong>: a structured, repeatable approach to pricing that produces measurably better results than instinct alone.</p>
+
+  <h2>Why Most Operators Underprice (and Don't Know It)</h2>
+
+  <p>The most common pricing mistake in independent hospitality is not overpricing. It is underpricing during periods of high demand while overpricing during periods of low demand. This happens because most operators set a single base rate and leave it largely unchanged, occasionally adjusting by $20-30 when they notice competitors moving.</p>
+
+  <p>The result is predictable: during your busiest weeks, you are leaving $30-60 per night on the table because your rate does not reflect the compression in your market. During your slowest weeks, you are sitting empty because your rate does not reflect the reduced demand. The revenue you lose is invisible — you never see the bookings you could have captured or the premium you could have charged.</p>
+
+  <div class="pullquote">Properties using dynamic seasonal calibration outperform static-rate competitors by an average of 23% in RevPAR across all measured market cycles.</div>
+
+  <p>The fix is not complicated. But it requires a shift in thinking: from setting a rate to building a rate architecture.</p>
+
+  <h2>The Four Dimensions of Rate Architecture</h2>
+
+  <p>Every pricing decision for an independent property exists at the intersection of four dimensions. Ignore any one of them and your pricing is incomplete.</p>
+
+  <h3>1. Seasonal Calibration</h3>
+
+  <p>Your rate should change every month — and in some markets, every week. A property in a coastal Florida market that charges the same rate in August (hurricane season, low tourism) as it does in March (peak season, spring break) is subsidizing slow months with revenue it will never capture during busy ones.</p>
+
+  <p>The approach is straightforward: establish a base rate for each room category that represents fair-market value during a period of average demand. Then apply monthly demand multipliers that increase or decrease that base rate according to your market's seasonal patterns.</p>
+
+  <div class="key-concept">
+    <span class="concept-label">How to Apply This</span>
+    <p>Start by analyzing your market's occupancy patterns over the past 12 months. AirDNA, Mashvisor, or even manual research on Airbnb's map view can reveal which months are high demand (80%+ area occupancy), which are moderate (55-75%), and which are low (below 55%).</p>
+    <p>Assign a multiplier to each month: 0.70-0.85 for low demand, 0.90-1.00 for normal demand, 1.05-1.15 for elevated demand, and 1.15-1.30+ for high demand and compression periods. Apply these multipliers to your base rate and you have a seasonal rate calendar that captures 85-90% of the opportunity that static pricing misses.</p>
+  </div>
+
+  <h3>2. Competitive Positioning</h3>
+
+  <p>Your rate does not exist in isolation. It exists in relation to every alternative a prospective guest could choose instead. A $200 nightly rate is expensive if your competitors charge $150 for a comparable experience. The same $200 rate is a bargain if your competitors charge $275.</p>
+
+  <p>Build a competitive set of 4-6 properties that a guest considering your listing would also evaluate. These should be similar in scale (within 50% of your bedroom count), quality tier, and geographic proximity. Track their rates weekly during peak season and monthly during off-season.</p>
+
+  <p>The metric that matters is your <strong>Rate Index</strong> — your rate divided by the comp-set average. A Rate Index of 1.10 means you are priced 10% above the market. Whether that position is correct depends on your experience differentiation.</p>
+
+  <h3>3. Experience Premium</h3>
+
+  <p>This is where most pricing advice stops short. Competitive positioning tells you where the market is. Experience premium tells you where <em>you</em> should be within that market based on the value you deliver.</p>
+
+  <p>A property with a private pool, designer interiors, and a 4.9 review score should not be priced at the comp-set average. It should be priced above it — and the question is how far above. The answer requires quantifying your differentiation across attributes that guests actually value: location proximity, design quality, amenity breadth, review scores, property character, service level, and privacy.</p>
+
+  <p>Score each attribute against your comp-set average. Weight them by how much each attribute influences a guest's willingness to pay a premium. The output is a justified rate premium — not a guess, but a calculated position.</p>
+
+  <div class="pullquote">Properties that have quantified their experiential differentiation rather than assumed it consistently capture 15-25% more revenue than properties with similar quality but instinct-based pricing.</div>
+
+  <h3>4. Demand Signal Recognition</h3>
+
+  <p>The first three dimensions are relatively stable — you calibrate them quarterly and adjust monthly. Demand signals change weekly and sometimes daily. They are the early warning system that tells you when to move from your standard rate posture to a more aggressive one.</p>
+
+  <p>The five signals to monitor:</p>
+
+  <ul>
+    <li><strong>Pickup pace:</strong> How many new bookings are you receiving in a 7-day and 30-day window? When pace accelerates beyond historical norms, demand is building.</li>
+    <li><strong>Competitor availability:</strong> When 3 or more comp-set properties reach 80%+ occupancy for a specific date range, compression is forming.</li>
+    <li><strong>Local event calendar:</strong> Conferences, festivals, sporting events, and seasonal drivers create predictable demand spikes. Map them quarterly and pre-position rates accordingly.</li>
+    <li><strong>Search and inquiry volume:</strong> More inquiries than normal for a given period signals building demand even before bookings convert.</li>
+    <li><strong>OTA positioning changes:</strong> When platforms begin featuring your market in promotional emails, market-level demand is shifting.</li>
+  </ul>
+
+  <p>When multiple signals align — elevated pickup pace, a major event, and competitor sellout — you are in a compression period. This is when aggressive rate positioning captures the revenue that pays for the entire slower season.</p>
+
+  <h2>The Five Rate Postures</h2>
+
+  <p>Rather than thinking about rate changes as isolated decisions, it helps to define a set of rate postures that you move between based on market conditions. Here are the five postures we use:</p>
+
+  <p><strong>Conservative</strong> (-5% to -15% vs. comp-set): Deployed during confirmed low demand. The objective is protecting occupancy, not maximizing rate. Use sparingly — conservative pricing that becomes habitual erodes rate integrity.</p>
+
+  <p><strong>Market</strong> (-2% to +5%): Your default posture during normal demand. Rate sits at or slightly above comp-set average, justified by your experience premium.</p>
+
+  <p><strong>Moderate</strong> (+5% to +15%): Deployed when demand signals indicate above-average occupancy trajectory. Begin considering minimum stay requirements.</p>
+
+  <p><strong>Aggressive</strong> (+15% to +30%): For confirmed compression periods — peak season, major events, multi-driver demand convergence. Minimum stays active. Restrict discount channels.</p>
+
+  <p><strong>Premium</strong> (+25% to +50%+): Maximum rate deployment for sellout-level demand confirmed across the comp-set. Every revenue lever engaged.</p>
+
+  <p>At any point in the year, your property should be operating in one of these five postures. The posture is determined by the data, not by how you feel about the market.</p>
+
+  <h2>What About Dynamic Pricing Tools?</h2>
+
+  <p>Tools like PriceLabs, Beyond Pricing, and Wheelhouse are useful — but they are not a substitute for a rate architecture. They are an execution layer that sits on top of your strategy.</p>
+
+  <p>A dynamic pricing tool without a rate architecture is an algorithm making decisions without context. It does not know your comp-set positioning strategy, your experience premium, or your demand signal interpretation. It optimizes within the parameters you give it. If those parameters are "base rate of $150, minimum of $100, maximum of $250," the tool will optimize within that range — but it will not tell you whether $150 is the right base rate, whether $100 is too low for your brand positioning, or whether $250 is leaving money on the table during compression.</p>
+
+  <p>Set your rate architecture first. Then use dynamic pricing tools to execute the day-to-day adjustments within that framework.</p>
+
+  <h2>The Weekly Rhythm</h2>
+
+  <p>Rate architecture is not a set-it-and-forget-it exercise. It is a weekly discipline that takes roughly one hour per week once you have the framework in place:</p>
+
+  <ul>
+    <li><strong>Monday:</strong> Update competitor rates. Recalculate your Rate Index. Log any changes to your comp-set positioning. (20 minutes)</li>
+    <li><strong>Monday:</strong> Log weekly demand signals — pickup pace, competitor availability, upcoming events. Assess compression level. (15 minutes)</li>
+    <li><strong>Wednesday:</strong> Review the pickup pace for the next 30-60 days. Adjust rate posture if new signals have emerged. (15 minutes)</li>
+    <li><strong>End of month:</strong> Enter actual performance data. Calculate RevPAR and compare to prior year. Adjust seasonal multipliers if actuals diverge from projections. (20 minutes)</li>
+  </ul>
+
+  <p>This is the rhythm that compounds. The data you collect in month one informs better decisions in month two. By month six, you have proprietary market intelligence that no competitor can replicate.</p>
+
+  <h2>Start Here</h2>
+
+  <p>If this framework resonates and you want to implement it immediately, here are the first three steps:</p>
+
+  <ol>
+    <li><strong>Identify your comp-set.</strong> Find 4-6 properties that match your tier, scale, and location. Document their current rates and review scores.</li>
+    <li><strong>Set your seasonal multipliers.</strong> Assign a demand multiplier to each month based on your market's historical occupancy patterns. Even rough estimates are better than a flat rate.</li>
+    <li><strong>Adopt a rate posture.</strong> Based on current demand conditions, decide whether you should be in Conservative, Market, Moderate, Aggressive, or Premium position. Adjust your rate accordingly.</li>
+  </ol>
+
+  <p>These three steps, executed consistently, will capture more revenue than any single pricing tool or tip. Not because they are sophisticated. Because they replace instinct with structure — and structure compounds.</p>
+
+  <!-- CTA -->
+  <div class="article-cta">
+    <div class="cta-label">Instrument 02 of the Operator's Suite</div>
+    <h3>The Rate Architecture Workbook</h3>
+    <p>The complete spreadsheet tool and methodology guide behind this framework. Eight interactive tabs with 189 working formulas — seasonal calibration, comp-set benchmarking, RevPAR velocity, demand signal tracking, experience-premium modeling, rate positioning, channel mix analysis, and a revenue dashboard.</p>
+    <a href="https://yieldhorizon.gumroad.com/l/ivstes" target="_blank">Acquire the Workbook — $147</a>
+  </div>
+
+  <!-- AUTHOR -->
+  <div class="article-author">
+    <div class="author-avatar">YH</div>
+    <div class="author-info">
+      <div class="author-name">Yield Horizon Hospitality</div>
+      <div class="author-title">Revenue intelligence for independent hotels and boutique operators.<br>Twenty years of institutional methodology. One platform.</div>
+    </div>
+  </div>
+
+</article>
+
+<!-- RELATED -->
+<section class="related">
+  <div class="related-inner">
+    <span class="label">Continue Reading</span>
+    <h3>Related Articles</h3>
+    <div class="related-grid">
+      <a class="related-card" href="journal.html">
+        <div class="card-cat">Operations</div>
+        <div class="card-title">The Airbnb Cleaning Checklist That Produces 5-Star Reviews</div>
+      </a>
+      <a class="related-card" href="journal.html">
+        <div class="card-cat">Guest Communication</div>
+        <div class="card-title">What to Say to Your Guests — And When to Say Nothing</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+
+<!-- ── COMP-SET SCORING MATRIX (LEAD MAGNET) ──────────────────── -->
+<section class="briefing-cta">
+  <div class="briefing-inner">
+    <span class="briefing-label">Free Instrument · Comp-Set Scoring Matrix</span>
+    <h2 class="briefing-title">Most operators are pricing<br>against the <em>wrong comp set.</em></h2>
+    <p class="briefing-body">The Comp-Set Scoring Matrix is the weighted methodology We use to identify the 4 to 6 properties that actually constrain your rate, and the ones you have been pricing against by accident. Twelve scoring criteria. One worksheet. Delivered with your first issue of the Yield Horizon Briefing.</p>
+    <a href="https://yieldhorizonbriefing.beehiiv.com/subscribe?utm_source=yhh&utm_medium=briefing-cta&utm_campaign=matrix" target="_blank" rel="noopener" class="briefing-button">Get the Matrix</a>
+    <p class="briefing-disclaimer">One insight per issue. No filler. Unsubscribe in one click.</p>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 Yield Horizon Hospitality &nbsp;&middot;&nbsp; <a href="index.html">Home</a> &nbsp;&middot;&nbsp; <a href="intelligence.html">Intelligence</a> &nbsp;&middot;&nbsp; <a href="journal.html">Journal</a> &nbsp;&middot;&nbsp; <a href="about.html">Methodology</a></p>
+</footer>
+
+</body>
+</html>

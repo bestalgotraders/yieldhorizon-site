@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="google-site-verification" content="a3FlorYSWCycxmzliUyoq9D8Xn_gl-4Q_AoISuI7yO8" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="canonical" href="https://yieldhorizonhospitality.net/article-comp-set-analysis.html" />
+<meta property="og:title" content="Comp Set Analysis: How Hotels and Hosts Should Track Competitors &mdash; Yield Horizon Hospitality">
+<meta property="og:description" content="Learn how to build and track a competitive set for your hotel or STR. The same methodology used by professional revenue managers, adapted for independent operators.">
+<meta property="og:url" content="https://yieldhorizonhospitality.net/article-comp-set-analysis.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Yield Horizon Hospitality">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Comp Set Analysis: How Hotels and Hosts Should Track Competitors &mdash; Yield Horizon Hospitality">
+<meta name="twitter:description" content="Learn how to build and track a competitive set for your hotel or STR. The same methodology used by professional revenue managers, adapted for independent operators.">
+<title>Comp Set Analysis: How Hotels and Hosts Should Track Competitors &mdash; Yield Horizon Hospitality</title>
+<meta name="description" content="Learn how to build and track a competitive set for your hotel or STR. The same methodology used by professional revenue managers, adapted for independent operators.">
+<meta name="keywords" content="hotel comp set analysis, competitive set STR, airbnb competitor analysis, vacation rental pricing, rate index, revenue management independent hotels, STR competitive benchmarking">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0D1E3C; --navy-mid: #162847; --gold: #B8963E; --gold-lt: #D4AE5A;
+    --gold-dim: #7A6128; --slate: #4A5568; --slate-lt: #718096;
+    --ivory: #F5F3EE; --ivory-dark: #EDE8DF; --white: #FFFFFF; --text-body: #2D3748;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body { font-family: 'DM Sans', sans-serif; background: var(--ivory); color: var(--text-body); overflow-x: hidden; }
+  body::before {
+    content: ''; position: fixed; inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none; z-index: 0; opacity: 0.5;
+  }
+
+  nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 1.25rem 4rem; background: rgba(13,30,60,0.97); border-bottom: 1px solid rgba(184,150,62,0.2); backdrop-filter: blur(12px); }
+  .nav-logo { display: flex; flex-direction: column; gap: 2px; }
+  .nav-logo a { text-decoration: none; }
+  .nav-logo-name { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 1.1rem; color: var(--white); letter-spacing: 0.06em; text-transform: uppercase; }
+  .nav-logo-sub { font-family: 'DM Mono', monospace; font-size: 0.58rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); }
+  .nav-links { display: flex; gap: 2.5rem; list-style: none; align-items: center; }
+  .nav-links a { font-family: 'DM Mono', monospace; font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.6); text-decoration: none; transition: color 0.3s; }
+  .nav-links a:hover { color: var(--gold); }
+  .nav-links a.active { color: var(--gold); }
+  .nav-cta { background: var(--gold) !important; color: var(--navy) !important; padding: 0.55rem 1.4rem; font-weight: 500; }
+  .nav-cta:hover { background: var(--gold-lt) !important; color: var(--navy) !important; }
+  .nav-hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; z-index: 201; }
+  .nav-hamburger span { width: 22px; height: 1.5px; background: var(--white); }
+
+  .article-hero { padding: 8rem 4rem 3rem; background: var(--navy); position: relative; overflow: hidden; }
+  .article-hero::before {
+    content: ''; position: absolute; inset: 0;
+    background-image: repeating-linear-gradient(90deg, rgba(255,255,255,0.02) 0px, rgba(255,255,255,0.02) 1px, transparent 1px, transparent 60px),
+      repeating-linear-gradient(0deg, rgba(255,255,255,0.02) 0px, rgba(255,255,255,0.02) 1px, transparent 1px, transparent 60px);
+  }
+  .article-hero-inner { max-width: 760px; margin: 0 auto; position: relative; z-index: 1; }
+  .article-meta { display: flex; gap: 2rem; align-items: center; margin-bottom: 1.5rem; }
+  .article-category { font-family: 'DM Mono', monospace; font-size: 0.62rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); background: rgba(184,150,62,0.12); padding: 0.35rem 0.9rem; }
+  .article-date { font-family: 'DM Mono', monospace; font-size: 0.62rem; letter-spacing: 0.1em; color: rgba(255,255,255,0.4); }
+  .article-hero h1 { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 2.8rem; line-height: 1.15; color: var(--white); margin-bottom: 1rem; }
+  .article-hero .subtitle { font-family: 'DM Sans', sans-serif; font-size: 1.05rem; line-height: 1.7; color: rgba(255,255,255,0.55); max-width: 600px; }
+  .article-hero .gold-line { width: 80px; height: 2px; background: var(--gold); margin: 1.5rem 0; }
+
+  .article-body { max-width: 720px; margin: 0 auto; padding: 3rem 2rem 4rem; position: relative; z-index: 1; }
+  .article-body h2 { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 1.7rem; color: var(--navy); margin: 2.5rem 0 0.8rem; padding-top: 1.5rem; border-top: 1px solid var(--ivory-dark); }
+  .article-body h2:first-of-type { border-top: none; padding-top: 0; }
+  .article-body h3 { font-family: 'DM Sans', sans-serif; font-weight: 600; font-size: 1.1rem; color: var(--navy); margin: 1.8rem 0 0.6rem; }
+  .article-body p { font-size: 1rem; line-height: 1.85; color: var(--text-body); margin-bottom: 1.2rem; }
+  .article-body ul, .article-body ol { margin: 0.8rem 0 1.2rem 1.5rem; }
+  .article-body li { font-size: 1rem; line-height: 1.8; color: var(--text-body); margin-bottom: 0.5rem; }
+  .article-body strong { color: var(--navy); }
+  .pullquote { font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-style: italic; line-height: 1.6; color: var(--navy); border-left: 3px solid var(--gold); padding: 0.8rem 0 0.8rem 1.5rem; margin: 2rem 0; }
+  .key-concept { background: var(--ivory-dark); padding: 1.5rem 1.8rem; margin: 1.5rem 0; border-left: 3px solid var(--gold); }
+  .key-concept p { margin-bottom: 0.6rem; }
+  .key-concept p:last-child { margin-bottom: 0; }
+  .key-concept .concept-label { font-family: 'DM Mono', monospace; font-size: 0.65rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.5rem; display: block; }
+
+  .mono-box { background: var(--ivory-dark); padding: 1.2rem 1.5rem; margin: 1.5rem 0; font-family: 'DM Mono', monospace; font-size: 0.9rem; color: var(--navy); line-height: 1.6; border-left: 3px solid var(--gold); }
+
+  .article-cta { background: var(--navy); padding: 2.5rem; margin: 2.5rem 0; text-align: center; position: relative; overflow: hidden; }
+  .article-cta::before { content: ''; position: absolute; inset: 0; background-image: repeating-linear-gradient(90deg, rgba(255,255,255,0.015) 0px, rgba(255,255,255,0.015) 1px, transparent 1px, transparent 60px), repeating-linear-gradient(0deg, rgba(255,255,255,0.015) 0px, rgba(255,255,255,0.015) 1px, transparent 1px, transparent 60px); }
+  .article-cta * { position: relative; z-index: 1; }
+  .article-cta .cta-label { font-family: 'DM Mono', monospace; font-size: 0.6rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.8rem; }
+  .article-cta h3 { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 1.5rem; color: var(--white); margin: 0 0 0.6rem; }
+  .article-cta p { color: rgba(255,255,255,0.6); font-size: 0.9rem; line-height: 1.6; margin-bottom: 1.2rem; }
+  .article-cta a { display: inline-block; font-family: 'DM Mono', monospace; font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none; background: var(--gold); color: var(--navy); padding: 0.8rem 2rem; transition: background 0.3s; }
+  .article-cta a:hover { background: var(--gold-lt); }
+
+  .article-author { display: flex; gap: 1.2rem; align-items: center; padding: 2rem 0; border-top: 1px solid var(--ivory-dark); margin-top: 2rem; }
+  .author-avatar { width: 50px; height: 50px; background: var(--navy); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 1.2rem; color: var(--gold); }
+  .author-info .author-name { font-weight: 600; color: var(--navy); font-size: 0.95rem; }
+  .author-info .author-title { font-size: 0.8rem; color: var(--slate-lt); line-height: 1.5; }
+
+  .related { background: var(--ivory-dark); padding: 3rem 2rem; margin-top: 2rem; }
+  .related-inner { max-width: 720px; margin: 0 auto; }
+  .related .label { font-family: 'DM Mono', monospace; font-size: 0.68rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); margin-bottom: 1rem; display: block; }
+  .related h3 { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 1.3rem; color: var(--navy); margin-bottom: 1.5rem; }
+  .related-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+  .related-card { background: var(--white); padding: 1.5rem; text-decoration: none; transition: transform 0.3s; }
+  .related-card:hover { transform: translateY(-2px); }
+  .related-card .card-cat { font-family: 'DM Mono', monospace; font-size: 0.58rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.4rem; }
+  .related-card .card-title { font-family: 'DM Sans', sans-serif; font-weight: 600; font-size: 0.95rem; color: var(--navy); line-height: 1.4; }
+
+  footer { background: var(--navy); padding: 3rem 4rem; text-align: center; font-family: 'DM Mono', monospace; font-size: 0.65rem; letter-spacing: 0.1em; color: rgba(255,255,255,0.35); }
+  footer a { color: var(--gold); text-decoration: none; }
+
+  @media (max-width: 768px) {
+    nav { padding: 1rem 1.5rem; }
+    .nav-links { display: none; }
+    .nav-links.nav-open { display: flex; flex-direction: column; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(13,30,60,0.98); z-index: 200; justify-content: flex-start; align-items: center; gap: 2rem; padding: 7rem 2rem 3rem; }
+    .nav-links.nav-open a { font-size: 1rem; color: rgba(255,255,255,0.7); }
+    .nav-links.nav-open .nav-cta { color: #0D1E3C !important; background: #B8963E; padding: 0.8rem 2rem; font-size: 0.8rem; }
+    .nav-hamburger { display: flex; }
+    .article-hero { padding: 6rem 1.5rem 2rem; }
+    .article-hero h1 { font-size: 1.9rem; }
+    .article-body { padding: 2rem 1.5rem 3rem; }
+    .related-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ── NEWSLETTER CTA (YIELD HORIZON BRIEFING) ───────────────── */
+  .briefing-cta {
+    background: var(--navy);
+    padding: 4rem 2rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .briefing-cta::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(184,150,62,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(184,150,62,0.04) 1px, transparent 1px);
+    background-size: 60px 60px;
+    pointer-events: none;
+  }
+  .briefing-inner {
+    max-width: 720px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+    text-align: center;
+  }
+  .briefing-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.25rem;
+    display: block;
+  }
+  .briefing-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300;
+    font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+    line-height: 1.15;
+    color: var(--white);
+    letter-spacing: -0.01em;
+    margin-bottom: 1.5rem;
+  }
+  .briefing-title em {
+    font-style: italic;
+    color: var(--gold);
+  }
+  .briefing-body {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.98rem;
+    font-weight: 300;
+    line-height: 1.75;
+    color: rgba(255,255,255,0.65);
+    margin: 0 auto 2rem;
+    max-width: 580px;
+  }
+  .briefing-button {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--navy) !important;
+    font-family: 'DM Mono', monospace;
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    padding: 1rem 2.5rem;
+    text-decoration: none;
+    transition: background 0.2s;
+  }
+  .briefing-button:hover {
+    background: var(--gold-lt, #D4AE5A);
+  }
+  .briefing-disclaimer {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.62rem;
+    letter-spacing: 0.1em;
+    color: rgba(255,255,255,0.35);
+    margin-top: 1.5rem;
+  }
+  @media (max-width: 768px) {
+    .briefing-cta { padding: 3rem 1.5rem; }
+  }
+
+</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S5X9DRGJ10"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag("js", new Date());
+  gtag("config", "G-S5X9DRGJ10");
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">
+    <a href="index.html">
+      <div class="nav-logo-name">Yield Horizon</div>
+      <div class="nav-logo-sub">Hospitality Intelligence</div>
+    </a>
+  </div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="intelligence.html">Intelligence</a></li>
+    <li><a href="journal.html" class="active">Journal</a></li>
+    <li><a href="about.html">Methodology</a></li>
+    <li><a href="index.html#contact" class="nav-cta">Request an Audit</a></li>
+  </ul>
+  <div class="nav-hamburger" onclick="document.querySelector('.nav-links').classList.toggle('nav-open')">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<header class="article-hero">
+  <div class="article-hero-inner">
+    <div class="article-meta">
+      <span class="article-category">Competitive Intelligence</span>
+      <span class="article-date">April 2026</span>
+    </div>
+    <h1>Comp Set Analysis: How Hotels and Hosts Should Track Competitors</h1>
+    <div class="gold-line"></div>
+    <p class="subtitle">The same competitive benchmarking methodology used by professional hotel revenue managers, adapted for independent operators and serious STR hosts. Build your comp set in 30 minutes. Track it in 15 minutes per week.</p>
+  </div>
+</header>
+
+<article class="article-body">
+
+  <div class="key-concept" style="margin-bottom: 1.8rem;">
+    <span class="concept-label">Free Resource</span>
+    <p>Want to build your comp set right now? The <a href="https://yieldhorizon.gumroad.com/l/qgkltj" style="color: var(--gold);">Comp-Set Scoring Matrix</a> gives you 7 weighted criteria to identify the properties that actually define your pricing position. Free download, no paywall.</p>
+  </div>
+
+  <p>Ask most hotel operators or STR hosts who their competitors are and you will get one of two answers. Either they name every property in their market, or they name the one listing that keeps undercutting their rate. Both answers are wrong, and both lead to pricing decisions that leave money on the table.</p>
+
+  <p>Professional revenue managers at major hotel companies do not think about competition this way. They work with a defined competitive set: a carefully selected group of 4 to 6 properties that a guest would realistically evaluate alongside theirs. Every pricing decision, every rate adjustment, every seasonal strategy is calibrated against that specific group. Not the whole market. Not a single rival. A precise, data-informed competitive frame.</p>
+
+  <p>This methodology is not reserved for 200-room hotels with dedicated revenue teams. Any independent operator can build and maintain a competitive set with nothing more than a spreadsheet and 15 minutes per week. The framework is the same. The tools are simpler. The impact on revenue is just as significant.</p>
+
+  <h2>What a Competitive Set Is (and What It Is Not)</h2>
+
+  <p>A competitive set is the group of properties that a guest would realistically consider when choosing between your listing and their alternatives. The key word is realistically. A 2-bedroom beachfront condo does not compete with a 5-bedroom mountain cabin, even if both are in the same state. A boutique hotel averaging $350 per night does not compete with a budget motel at $89, even if they share the same exit off the highway.</p>
+
+  <p>Your comp set should include 4 to 6 properties that share four characteristics with yours:</p>
+
+  <h3>1. Similar Property Type</h3>
+  <p>Match the bedroom count, the general property category, and the sleeping capacity. A 3-bedroom cabin competes with other 3-bedroom cabins. A boutique hotel with 25 rooms competes with other boutique hotels in the 15 to 40 room range. Mixing property types in your comp set distorts every comparison you make.</p>
+
+  <h3>2. Comparable Location</h3>
+  <p>Properties within the same neighborhood, district, or micro-market. Location is the strongest filter a guest applies when searching. A beachfront property competes with other beachfront properties, not with listings two miles inland. A downtown boutique hotel competes with other downtown options, not with suburban extended-stay properties.</p>
+
+  <h3>3. Similar Quality Tier</h3>
+  <p>Match the general quality level based on review scores, photo quality, and amenity profile. A property averaging 4.8 stars with professional photography competes with other high-quality listings. Including a 3.9-star property with phone photos in your comp set will make your Rate Index look artificially strong, which leads to overpricing or false confidence in your position.</p>
+
+  <h3>4. Overlapping Price Range</h3>
+  <p>Your competitors' rates should fall within approximately 30% above or below your current rate. Properties priced dramatically higher or lower serve different guest segments. Including a luxury property at $600 per night in a comp set where you charge $200 adds noise, not signal.</p>
+
+  <div class="key-concept">
+    <span class="concept-label">The Selection Test</span>
+    <p>For each property you consider adding to your comp set, ask one question: would a guest booking my property seriously consider booking this one instead? If the answer is no, it does not belong in your competitive set regardless of how close it is geographically or how similar the bedroom count.</p>
+  </div>
+
+  <h2>Building Your Comp Set: The Practical Process</h2>
+
+  <p>Open your primary booking platform. Search for your own market the way a guest would: your location, your bedroom count, your approximate dates, your general price range. Sort by relevance.</p>
+
+  <p>The first 15 to 20 results that appear are your candidate pool. From this group, select the 4 to 6 that best match the four criteria above. Write down each property's name, platform URL, current nightly rate, review score, and the key amenities they highlight.</p>
+
+  <p>This exercise takes 20 to 30 minutes the first time. After that, your comp set is established and you are simply tracking the same properties week over week.</p>
+
+  <h3>Common Selection Mistakes</h3>
+
+  <p><strong>Including aspirational competitors.</strong> The property you wish you competed with is not the same as the property you actually compete with. If a listing has 500 reviews, professional interior design, and a rate 50% above yours, it is not in your comp set. It is a quality tier above you. You can aspire to compete with it. You cannot price as if you already do.</p>
+
+  <p><strong>Including too many properties.</strong> More than 6 competitors adds complexity without improving the quality of your analysis. The noise increases faster than the signal. Four strong comparables produce better pricing intelligence than ten loosely similar ones.</p>
+
+  <p><strong>Never updating the set.</strong> Properties enter and exit your market. New listings appear. Old listings renovate and move up in quality. Others decline. Review your comp set every 90 days and replace any property that no longer meets the four criteria.</p>
+
+  <h2>The Rate Index: One Number That Changes Everything</h2>
+
+  <p>Once your comp set is identified, you need a single metric that tells you where you stand relative to your competition. That metric is the Rate Index.</p>
+
+  <div class="mono-box">Your Nightly Rate / Comp Set Average Rate = Rate Index</div>
+
+  <p>If your rate is $180 and your comp set average is $165, your Rate Index is 1.09. You are priced at a 9% premium to your competitive set. If your rate is $150 and your comp set average is $175, your Rate Index is 0.86. You are priced 14% below your competition.</p>
+
+  <p>Neither position is inherently right or wrong. A Rate Index above 1.0 is justified when your property's quality, reviews, and amenities support the premium. A Rate Index below 1.0 might be appropriate for a new listing building its review base, or during a shoulder season where you are prioritizing occupancy over rate.</p>
+
+  <p>The power of the Rate Index is not in any single calculation. It is in the trend over time.</p>
+
+  <h3>The Weekly Rate Index Ritual</h3>
+
+  <p>Every Monday, spend 10 minutes checking the current nightly rate for each property in your comp set for the upcoming weekend. Calculate the average. Divide your rate by that average. Write down the number.</p>
+
+  <p>After 4 weeks, you will know your typical pricing position. After 8 weeks, you will notice patterns: weeks where you drift below market without realizing it, weeks where a competitor raises rates and your premium evaporates, weeks where your Rate Index spikes because a local event compressed the market and your competitors adjusted but you did not.</p>
+
+  <p>After 12 weeks, you will have a proprietary dataset about your competitive position that no pricing tool, no AirDNA report, and no industry benchmark can replicate. Because it is specific to your property, your market, and your actual competitors.</p>
+
+  <div class="pullquote">The operators who track their Rate Index weekly for 6 months make better pricing decisions than the operators who use dynamic pricing software but never check whether the software's output makes sense. The tool adjusts. The Rate Index tells you whether the adjustment was right.</div>
+
+  <h2>Beyond Rate: What Else Your Comp Set Tells You</h2>
+
+  <p>Rate positioning is the primary use case for comp set analysis, but it is not the only one. Once you are tracking 4 to 6 competitors weekly, you will naturally start noticing other patterns that inform your operation.</p>
+
+  <h3>Availability Patterns</h3>
+  <p>If 3 out of 5 competitors are booked for an upcoming weekend and you still have availability, the market is telling you something. Either your rate is too high (guests are choosing competitors over you) or the market is compressing and you should raise your rate because remaining inventory is scarce. The comp set data helps you determine which scenario you are in.</p>
+
+  <h3>Listing Quality Gaps</h3>
+  <p>Reviewing competitor listings regularly reveals opportunities. A competitor with a higher review score but lower-quality photos is vulnerable to a listing refresh from you. A competitor who added a new amenity that guests are praising in reviews is signaling a market expectation shift you should evaluate. Comp set monitoring is not just about rate. It is about competitive awareness across every dimension a guest evaluates.</p>
+
+  <h3>Review Intelligence</h3>
+  <p>Read your competitors' recent reviews every month. The complaints guests leave about competing properties are your opportunities. If three different guests at a competitor mention noisy air conditioning, you now know that quiet HVAC is a differentiator worth highlighting in your listing. If guests consistently praise a competitor's welcome guide, that tells you the market values that touchpoint and you should invest in yours.</p>
+
+  <h2>How Hotels Do It (and What Hosts Can Learn)</h2>
+
+  <p>In the hotel industry, competitive set analysis is not optional. It is the foundation of every revenue management decision. Hotels subscribe to STR (Smith Travel Research) data, which provides weekly benchmarking reports comparing their performance to a defined comp set across three core metrics: occupancy, ADR (Average Daily Rate), and RevPAR (Revenue Per Available Room).</p>
+
+  <p>Independent operators and STR hosts do not need a $10,000 data subscription to get the same intelligence. The principles are identical. The data collection is manual instead of automated, but the analytical framework is the same.</p>
+
+  <p>The hotel industry's comp set discipline teaches three lessons that every independent operator should internalize:</p>
+
+  <p><strong>First, never price in isolation.</strong> Your rate means nothing without context. $200 per night is expensive in one comp set and cheap in another. The Rate Index gives you that context every week.</p>
+
+  <p><strong>Second, track trends, not snapshots.</strong> A single week's data is interesting. Twelve weeks of data is actionable. The patterns that emerge from consistent tracking are worth more than any point-in-time analysis.</p>
+
+  <p><strong>Third, the comp set is a living document.</strong> Hotels review and adjust their competitive set annually. Independent operators should do the same quarterly. Markets evolve. New competitors appear. Old competitors change. Your comp set should reflect the current competitive landscape, not the one that existed when you first set up your listing.</p>
+
+  <h2>Getting Started Today</h2>
+
+  <p>You do not need software, a data subscription, or a revenue management background to build a competitive set and start tracking your Rate Index. You need a spreadsheet with six columns: competitor name, platform URL, nightly rate, review score, key amenities, and the date you recorded the data. That is the entire infrastructure.</p>
+
+  <p>The discipline is not in the complexity. It is in the consistency. Fifteen minutes every Monday. The same 4 to 6 properties. The same calculation. The same trend line growing one data point longer each week.</p>
+
+  <p>After three months, you will have built a competitive intelligence asset that no tool can replicate and no competitor can access. It will be specific to your property, your market, and your guests. And it will inform every pricing decision you make from that point forward.</p>
+
+  <div class="article-cta">
+    <div class="cta-label">Free Resource</div>
+    <h3>Build Your Comp Set Now</h3>
+    <p>The Comp-Set Scoring Matrix gives you 7 weighted criteria to identify and score your real competitive set. Includes a 6-property candidate worksheet and Rate Index calculation framework.</p>
+    <a href="https://yieldhorizon.gumroad.com/l/qgkltj" target="_blank">Download Free &mdash; No Cost</a>
+  </div>
+
+  <div class="article-cta">
+    <div class="cta-label">Go Deeper</div>
+    <h3>Rate Architecture: The Complete Pricing Framework</h3>
+    <p>The comp set is the foundation. Rate Architecture builds the full pricing system on top of it: demand signals, the five rate postures, seasonal calibration, and the weekly revenue rhythm.</p>
+    <a href="https://yieldhorizon.gumroad.com/l/ybbinm" target="_blank">Acquire &mdash; $29.99</a>
+    <br>
+    <a href="https://www.amazon.com/dp/B0GX2ZVKH1" target="_blank" rel="noopener" style="display: inline-block; margin-top: 10px; font-size: 0.65rem; color: var(--gold); text-decoration: none; background: none; padding: 0; letter-spacing: 0.1em; text-transform: none;">Also available on Amazon Kindle &mdash; $9.99</a>
+  </div>
+
+  <div class="article-author">
+    <div class="author-avatar">YH</div>
+    <div class="author-info">
+      <div class="author-name">Yield Horizon Hospitality</div>
+      <div class="author-title">Revenue intelligence for independent hotels and boutique operators.<br>Twenty years of institutional methodology. One platform.</div>
+    </div>
+  </div>
+
+</article>
+
+<section class="related">
+  <div class="related-inner">
+    <span class="label">Continue Reading</span>
+    <h3>Related Articles</h3>
+    <div class="related-grid">
+      <a class="related-card" href="article-how-to-price-your-airbnb.html">
+        <div class="card-cat">Rate Architecture</div>
+        <div class="card-title">How to Price Your Airbnb: A Revenue Manager's Framework</div>
+      </a>
+      <a class="related-card" href="article-str-revenue-metrics.html">
+        <div class="card-cat">Revenue Intelligence</div>
+        <div class="card-title">5 Revenue Metrics Every STR Host Should Track Weekly</div>
+      </a>
+    </div>
+  </div>
+</section>
+<!-- ── COMP-SET SCORING MATRIX (LEAD MAGNET) ──────────────────── -->
+<section class="briefing-cta">
+  <div class="briefing-inner">
+    <span class="briefing-label">Free Instrument · Comp-Set Scoring Matrix</span>
+    <h2 class="briefing-title">Most operators are pricing<br>against the <em>wrong comp set.</em></h2>
+    <p class="briefing-body">The Comp-Set Scoring Matrix is the weighted methodology We use to identify the 4 to 6 properties that actually constrain your rate, and the ones you have been pricing against by accident. Twelve scoring criteria. One worksheet. Delivered with your first issue of the Yield Horizon Briefing.</p>
+    <a href="https://yieldhorizonbriefing.beehiiv.com/subscribe?utm_source=yhh&utm_medium=briefing-cta&utm_campaign=matrix" target="_blank" rel="noopener" class="briefing-button">Get the Matrix</a>
+    <p class="briefing-disclaimer">One insight per issue. No filler. Unsubscribe in one click.</p>
+  </div>
+</section>
+
+
+<footer>
+  <p>&copy; 2026 Yield Horizon Hospitality &nbsp;&middot;&nbsp; <a href="index.html">Home</a> &nbsp;&middot;&nbsp; <a href="intelligence.html">Intelligence</a> &nbsp;&middot;&nbsp; <a href="journal.html">Journal</a> &nbsp;&middot;&nbsp; <a href="about.html">Methodology</a></p>
+</footer>
+
+</body>
+</html>

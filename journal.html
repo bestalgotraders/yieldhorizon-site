@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="google-site-verification" content="a3FlorYSWCycxmzliUyoq9D8Xn_gl-4Q_AoISuI7yO8" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="canonical" href="https://yieldhorizonhospitality.net/journal.html" />
+<meta property="og:title" content="The Journal — Yield Horizon Hospitality">
+<meta property="og:description" content="The Journal — Yield Horizon Hospitality">
+<meta property="og:url" content="https://yieldhorizonhospitality.net/journal.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Yield Horizon Hospitality">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Journal — Yield Horizon Hospitality">
+<meta name="twitter:description" content="The Journal — Yield Horizon Hospitality">
+<title>The Journal — Yield Horizon Hospitality</title>
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy:   #0D1E3C;
+    --navy-mid: #162847;
+    --navy-light: #1E3456;
+    --gold:   #B8963E;
+    --gold-lt: #D4AE5A;
+    --gold-dim: #7A6128;
+    --slate:  #4A5568;
+    --slate-lt: #718096;
+    --ivory:  #F5F3EE;
+    --ivory-dark: #EDE8DF;
+    --white:  #FFFFFF;
+    --text-body: #2D3748;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--ivory);
+    color: var(--text-body);
+    overflow-x: hidden;
+  }
+
+  body::before {
+    content: '';
+    position: fixed; inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none; z-index: 0; opacity: 0.5;
+  }
+
+  /* ── TYPOGRAPHY ────────────────────────────────────────── */
+  .label {
+    font-family: 'DM Mono', monospace; font-size: 0.68rem;
+    letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold);
+  }
+
+  /* ── NAV ────────────────────────────────────────────────── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1.25rem 4rem;
+    background: rgba(13, 30, 60, 0.97);
+    border-bottom: 1px solid rgba(184, 150, 62, 0.2);
+    backdrop-filter: blur(12px);
+  }
+  .nav-logo { display: flex; flex-direction: column; gap: 2px; }
+  .nav-logo a { text-decoration: none; }
+  .nav-logo-name {
+    font-family: 'Cormorant Garamond', serif; font-weight: 600;
+    font-size: 1.1rem; color: var(--white);
+    letter-spacing: 0.06em; text-transform: uppercase;
+  }
+  .nav-logo-sub {
+    font-family: 'DM Mono', monospace; font-size: 0.58rem;
+    letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold);
+  }
+  .nav-links { display: flex; gap: 2.5rem; list-style: none; align-items: center; }
+  .nav-links a {
+    font-family: 'DM Mono', monospace; font-size: 0.7rem;
+    letter-spacing: 0.12em; text-transform: uppercase;
+    color: rgba(255,255,255,0.6); text-decoration: none; transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--gold); }
+  .nav-links a.active { color: var(--gold); }
+  .nav-cta {
+    font-family: 'DM Mono', monospace; font-size: 0.68rem;
+    letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--navy) !important; background: var(--gold);
+    padding: 0.55rem 1.25rem; text-decoration: none; transition: background 0.2s;
+  }
+  .nav-cta:hover { background: var(--gold-lt) !important; color: var(--navy) !important; }
+  .nav-hamburger {
+    display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; z-index: 201;
+  }
+  .nav-hamburger span { width: 22px; height: 1.5px; background: var(--white); transition: transform 0.3s, opacity 0.3s; }
+
+  /* ── PAGE HERO ──────────────────────────────────────────── */
+  .page-hero {
+    background: var(--navy);
+    padding: 10rem 4rem 4.5rem;
+    position: relative; overflow: hidden;
+  }
+  .page-hero-grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(184,150,62,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(184,150,62,0.04) 1px, transparent 1px);
+    background-size: 80px 80px; pointer-events: none;
+  }
+  .page-hero-gradient {
+    position: absolute; bottom: 0; left: 0; right: 0; height: 50%;
+    background: linear-gradient(to top, var(--navy) 30%, transparent); pointer-events: none;
+  }
+  .page-hero-inner {
+    position: relative; z-index: 2; max-width: 1140px; margin: 0 auto;
+  }
+  .page-hero-tag { margin-bottom: 2rem; }
+  .page-hero-title {
+    font-family: 'Cormorant Garamond', serif; font-weight: 300;
+    font-size: clamp(2.8rem, 5.5vw, 5rem); line-height: 1.05;
+    color: var(--white); letter-spacing: -0.02em; max-width: 800px; margin-bottom: 2rem;
+  }
+  .page-hero-title em { font-style: italic; color: var(--gold); }
+  .page-hero-body {
+    font-size: 1.05rem; font-weight: 300; line-height: 1.8;
+    color: rgba(255,255,255,0.55); max-width: 600px;
+  }
+
+  /* ── GOLD RULE ──────────────────────────────────────────── */
+  .gold-rule {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    opacity: 0.4;
+  }
+
+  /* ── JOURNAL FILTER BAR ─────────────────────────────────── */
+  .filter-bar {
+    background: var(--ivory-dark);
+    border-bottom: 1px solid rgba(0,0,0,0.06);
+    position: sticky; top: 56px; z-index: 50;
+  }
+  .filter-inner {
+    max-width: 1140px; margin: 0 auto;
+    padding: 1rem 4rem;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .filter-categories {
+    display: flex; gap: 0.25rem; list-style: none;
+  }
+  .filter-cat {
+    font-family: 'DM Mono', monospace; font-size: 0.62rem;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--slate-lt); background: transparent;
+    padding: 0.5rem 1rem; border: 1px solid transparent;
+    cursor: pointer; transition: all 0.2s;
+  }
+  .filter-cat:hover { color: var(--navy); border-color: var(--ivory-dark); }
+  .filter-cat.active {
+    color: var(--navy); background: var(--white);
+    border-color: rgba(0,0,0,0.08);
+  }
+  .filter-search {
+    font-family: 'DM Sans', sans-serif; font-size: 0.82rem;
+    padding: 0.5rem 1rem; background: var(--white);
+    border: 1px solid rgba(0,0,0,0.08); color: var(--navy);
+    outline: none; width: 220px; transition: border-color 0.2s;
+    border-radius: 0;
+  }
+  .filter-search::placeholder { color: var(--slate-lt); }
+  .filter-search:focus { border-color: var(--gold); }
+
+  /* ── JOURNAL LAYOUT ─────────────────────────────────────── */
+  .journal-layout {
+    max-width: 1140px; margin: 0 auto;
+    padding: 3.5rem 4rem 5rem;
+    display: grid;
+    grid-template-columns: 1fr 340px;
+    gap: 4rem;
+  }
+
+  /* ── FEATURED ARTICLE ───────────────────────────────────── */
+  .featured {
+    margin-bottom: 3rem;
+    padding-bottom: 3rem;
+    border-bottom: 1px solid var(--ivory-dark);
+  }
+  .featured-tag {
+    font-family: 'DM Mono', monospace; font-size: 0.6rem;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--gold); margin-bottom: 1.25rem;
+    display: flex; align-items: center; gap: 1rem;
+  }
+  .featured-tag-line {
+    height: 1px; width: 40px; background: var(--gold); opacity: 0.4;
+  }
+  .featured-title {
+    font-family: 'Cormorant Garamond', serif; font-weight: 500;
+    font-size: clamp(1.8rem, 3vw, 2.6rem); line-height: 1.15;
+    color: var(--navy); letter-spacing: -0.02em; margin-bottom: 1rem;
+    transition: color 0.2s; cursor: pointer;
+  }
+  .featured-title:hover { color: var(--gold); }
+  .featured-title em { font-style: italic; color: var(--gold); }
+  .featured-excerpt {
+    font-size: 1rem; font-weight: 300; line-height: 1.85;
+    color: var(--slate); max-width: 680px; margin-bottom: 1.5rem;
+  }
+  .featured-meta {
+    display: flex; align-items: center; gap: 1.5rem;
+  }
+  .featured-meta-item {
+    font-family: 'DM Mono', monospace; font-size: 0.58rem;
+    letter-spacing: 0.1em; text-transform: uppercase; color: var(--slate-lt);
+  }
+  .featured-meta-dot {
+    width: 3px; height: 3px; border-radius: 50%;
+    background: var(--gold); opacity: 0.5;
+  }
+  .featured-read {
+    font-family: 'DM Mono', monospace; font-size: 0.62rem;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--gold); text-decoration: none;
+    border-bottom: 1px solid rgba(184,150,62,0.3);
+    padding-bottom: 2px; transition: border-color 0.2s;
+  }
+  .featured-read:hover { border-color: var(--gold); }
+
+  /* ── ARTICLE LIST ───────────────────────────────────────── */
+  .article-list { display: flex; flex-direction: column; gap: 0; }
+  .article-item {
+    padding: 2rem 0;
+    border-bottom: 1px solid var(--ivory-dark);
+    transition: background 0.2s;
+  }
+  .article-item:first-child { padding-top: 0; }
+  .article-tag {
+    font-family: 'DM Mono', monospace; font-size: 0.56rem;
+    letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--gold); margin-bottom: 0.75rem;
+    display: flex; align-items: center; gap: 0.75rem;
+  }
+  .article-tag-date {
+    color: var(--slate-lt);
+  }
+  .article-title {
+    font-family: 'Cormorant Garamond', serif; font-weight: 600;
+    font-size: 1.3rem; line-height: 1.25; color: var(--navy);
+    margin-bottom: 0.6rem; cursor: pointer; transition: color 0.2s;
+  }
+  .article-title:hover { color: var(--gold); }
+  .article-excerpt {
+    font-size: 0.85rem; font-weight: 300; line-height: 1.75;
+    color: var(--slate); margin-bottom: 1rem;
+  }
+  .article-read {
+    font-family: 'DM Mono', monospace; font-size: 0.58rem;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--gold-dim); text-decoration: none;
+    transition: color 0.2s;
+  }
+  .article-read:hover { color: var(--gold); }
+
+  /* ── SIDEBAR ────────────────────────────────────────────── */
+  .sidebar { display: flex; flex-direction: column; gap: 2.5rem; }
+
+  /* Sidebar: Newsletter */
+  .sidebar-newsletter {
+    background: var(--navy);
+    padding: 2.25rem 2rem;
+    position: relative; overflow: hidden;
+  }
+  .sidebar-newsletter::before {
+    content: ''; position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(184,150,62,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(184,150,62,0.03) 1px, transparent 1px);
+    background-size: 40px 40px; pointer-events: none;
+  }
+  .sidebar-newsletter > * { position: relative; z-index: 2; }
+  .sidebar-nl-tag {
+    font-family: 'DM Mono', monospace; font-size: 0.58rem;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--gold); margin-bottom: 1rem;
+  }
+  .sidebar-nl-title {
+    font-family: 'Cormorant Garamond', serif; font-weight: 500;
+    font-size: 1.35rem; line-height: 1.2; color: var(--white);
+    margin-bottom: 0.75rem;
+  }
+  .sidebar-nl-title em { font-style: italic; color: var(--gold); }
+  .sidebar-nl-body {
+    font-size: 0.78rem; font-weight: 300; line-height: 1.7;
+    color: rgba(255,255,255,0.45); margin-bottom: 1.25rem;
+  }
+  .sidebar-nl-form { display: flex; flex-direction: column; gap: 0.6rem; }
+  .sidebar-nl-input {
+    font-family: 'DM Sans', sans-serif; font-size: 0.82rem;
+    padding: 0.7rem 0.9rem; background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1); color: var(--white);
+    outline: none; transition: border-color 0.2s; border-radius: 0;
+  }
+  .sidebar-nl-input::placeholder { color: rgba(255,255,255,0.25); }
+  .sidebar-nl-input:focus { border-color: var(--gold); }
+  .sidebar-nl-submit {
+    font-family: 'DM Mono', monospace; font-size: 0.62rem;
+    letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--navy); background: var(--gold);
+    padding: 0.7rem 1.25rem; border: none; cursor: pointer;
+    transition: background 0.2s; border-radius: 0;
+  }
+  .sidebar-nl-submit:hover { background: var(--gold-lt); }
+  .sidebar-nl-note {
+    font-family: 'DM Mono', monospace; font-size: 0.52rem;
+    letter-spacing: 0.06em; color: rgba(255,255,255,0.18); margin-top: 0.4rem;
+  }
+
+  /* Sidebar: Topics */
+  .sidebar-topics {
+    border: 1px solid var(--ivory-dark);
+    padding: 2rem;
+  }
+  .sidebar-section-title {
+    font-family: 'DM Mono', monospace; font-size: 0.6rem;
+    letter-spacing: 0.18em; text-transform: uppercase;
+    color: var(--gold-dim); margin-bottom: 1.25rem;
+    padding-bottom: 0.75rem; border-bottom: 1px solid var(--ivory-dark);
+  }
+  .topic-list { display: flex; flex-direction: column; gap: 0; }
+  .topic-item {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0.6rem 0;
+    border-bottom: 1px solid rgba(0,0,0,0.04);
+    cursor: pointer; transition: color 0.2s;
+  }
+  .topic-item:last-child { border-bottom: none; }
+  .topic-item:hover .topic-name { color: var(--gold); }
+  .topic-name {
+    font-size: 0.82rem; font-weight: 400; color: var(--navy); transition: color 0.2s;
+  }
+  .topic-count {
+    font-family: 'DM Mono', monospace; font-size: 0.6rem;
+    color: var(--slate-lt); letter-spacing: 0.05em;
+  }
+
+  /* Sidebar: Featured Instrument */
+  .sidebar-instrument {
+    border: 1px solid var(--ivory-dark);
+    padding: 2rem;
+    background: var(--white);
+  }
+  .sidebar-inst-tag {
+    font-family: 'DM Mono', monospace; font-size: 0.56rem;
+    letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--gold); margin-bottom: 0.75rem;
+  }
+  .sidebar-inst-name {
+    font-family: 'Cormorant Garamond', serif; font-weight: 600;
+    font-size: 1.1rem; color: var(--navy); line-height: 1.25;
+    margin-bottom: 0.5rem;
+  }
+  .sidebar-inst-desc {
+    font-size: 0.78rem; font-weight: 300; line-height: 1.7;
+    color: var(--slate); margin-bottom: 1.25rem;
+  }
+  .sidebar-inst-footer {
+    display: flex; align-items: center; justify-content: space-between;
+    padding-top: 1rem; border-top: 1px solid var(--ivory-dark);
+  }
+  .sidebar-inst-price {
+    font-family: 'DM Mono', monospace; font-size: 0.9rem;
+    font-weight: 500; color: var(--navy);
+  }
+  .sidebar-inst-cta {
+    font-family: 'DM Mono', monospace; font-size: 0.58rem;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--gold); text-decoration: none;
+    border-bottom: 1px solid rgba(184,150,62,0.3);
+    padding-bottom: 2px; transition: border-color 0.2s;
+  }
+  .sidebar-inst-cta:hover { border-color: var(--gold); }
+
+  /* Sidebar: Recent */
+  .sidebar-recent {
+    border: 1px solid var(--ivory-dark);
+    padding: 2rem;
+  }
+  .recent-list { display: flex; flex-direction: column; gap: 0; }
+  .recent-item {
+    padding: 0.75rem 0;
+    border-bottom: 1px solid rgba(0,0,0,0.04);
+  }
+  .recent-item:first-child { padding-top: 0; }
+  .recent-item:last-child { border-bottom: none; }
+  .recent-item-tag {
+    font-family: 'DM Mono', monospace; font-size: 0.52rem;
+    letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--gold); margin-bottom: 0.3rem;
+  }
+  .recent-item-title {
+    font-size: 0.82rem; font-weight: 500; color: var(--navy);
+    line-height: 1.35; cursor: pointer; transition: color 0.2s;
+  }
+  .recent-item-title:hover { color: var(--gold); }
+
+  /* ── FOOTER ─────────────────────────────────────────────── */
+  footer {
+    background: var(--navy); padding: 3rem 4rem;
+    display: flex; align-items: flex-end; justify-content: space-between;
+    border-top: 1px solid rgba(184,150,62,0.15);
+  }
+  .footer-left { display: flex; flex-direction: column; gap: 0.5rem; }
+  .footer-name {
+    font-family: 'Cormorant Garamond', serif; font-weight: 600;
+    font-size: 1rem; color: var(--white); letter-spacing: 0.04em; text-transform: uppercase;
+  }
+  .footer-tagline {
+    font-family: 'DM Mono', monospace; font-size: 0.55rem;
+    letter-spacing: 0.14em; text-transform: uppercase; color: rgba(184,150,62,0.5);
+  }
+  .footer-right {
+    font-family: 'DM Mono', monospace; font-size: 0.6rem;
+    letter-spacing: 0.1em; color: rgba(255,255,255,0.2); text-align: right; line-height: 1.8;
+  }
+  .footer-right a { color: rgba(255,255,255,0.35); text-decoration: none; transition: color 0.2s; }
+  .footer-right a:hover { color: var(--gold); }
+
+  /* ── ANIMATIONS ─────────────────────────────────────────── */
+  .fade-up { transition: opacity 0.85s cubic-bezier(0.16,1,0.3,1), transform 0.85s cubic-bezier(0.16,1,0.3,1); opacity: 1; transform: translateY(0); }
+  .js-loaded .fade-up { opacity: 0; transform: translateY(32px); }
+  .js-loaded .fade-up.visible { opacity: 1; transform: translate(0,0); }
+  .fade-up-delay-1 { transition-delay: 0.1s; }
+  .fade-up-delay-2 { transition-delay: 0.22s; }
+  .fade-up-delay-3 { transition-delay: 0.34s; }
+  .rule-draw { transform-origin: left center; transform: scaleX(1); transition: none; }
+  .js-loaded .rule-draw { transform: scaleX(0); transition: transform 1s cubic-bezier(0.16,1,0.3,1); }
+  .js-loaded .rule-draw.visible { transform: scaleX(1); }
+
+  /* ── RESPONSIVE ─────────────────────────────────────────── */
+  @media (max-width: 1024px) {
+    .journal-layout { grid-template-columns: 1fr; gap: 3rem; }
+    .sidebar { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+  }
+  @media (max-width: 900px) {
+    nav { padding: 1rem 1.5rem; }
+    .nav-links { display: none; }
+    .nav-links.nav-open {
+      display: flex;
+      flex-direction: column;
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(13, 30, 60, 0.98);
+      z-index: 200;
+      justify-content: flex-start;
+      align-items: center;
+      gap: 2rem;
+      padding: 7rem 2rem 3rem;
+    }
+    .nav-links.nav-open a {
+      font-size: 1rem;
+      color: rgba(255,255,255,0.7);
+    }
+    .nav-links.nav-open .nav-cta {
+      color: #0D1E3C !important;
+      background: #B8963E;
+      padding: 0.8rem 2rem;
+      font-size: 0.8rem;
+    }
+    .nav-hamburger { display: flex; }
+    .page-hero { padding: 8rem 1.5rem 3rem; }
+    .filter-inner { padding: 0.75rem 1.5rem; flex-wrap: wrap; gap: 0.75rem; }
+    .filter-search { width: 100%; }
+    .journal-layout { padding: 2.5rem 1.5rem 4rem; }
+    .sidebar { grid-template-columns: 1fr; }
+    footer { flex-direction: column; gap: 1.5rem; text-align: center; }
+    .footer-right { text-align: center; }
+  }
+  @media (max-width: 600px) {
+    .filter-categories { flex-wrap: wrap; }
+  }
+
+  /* ── NEWSLETTER CTA (YIELD HORIZON BRIEFING) ───────────────── */
+  .briefing-cta {
+    background: var(--navy);
+    padding: 4rem 2rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .briefing-cta::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(184,150,62,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(184,150,62,0.04) 1px, transparent 1px);
+    background-size: 60px 60px;
+    pointer-events: none;
+  }
+  .briefing-inner {
+    max-width: 720px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+    text-align: center;
+  }
+  .briefing-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.25rem;
+    display: block;
+  }
+  .briefing-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300;
+    font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+    line-height: 1.15;
+    color: var(--white);
+    letter-spacing: -0.01em;
+    margin-bottom: 1.5rem;
+  }
+  .briefing-title em {
+    font-style: italic;
+    color: var(--gold);
+  }
+  .briefing-body {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.98rem;
+    font-weight: 300;
+    line-height: 1.75;
+    color: rgba(255,255,255,0.65);
+    margin: 0 auto 2rem;
+    max-width: 580px;
+  }
+  .briefing-button {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--navy) !important;
+    font-family: 'DM Mono', monospace;
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    padding: 1rem 2.5rem;
+    text-decoration: none;
+    transition: background 0.2s;
+  }
+  .briefing-button:hover {
+    background: var(--gold-lt, #D4AE5A);
+  }
+  .briefing-disclaimer {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.62rem;
+    letter-spacing: 0.1em;
+    color: rgba(255,255,255,0.35);
+    margin-top: 1.5rem;
+  }
+  @media (max-width: 768px) {
+    .briefing-cta { padding: 3rem 1.5rem; }
+  }
+
+</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S5X9DRGJ10"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag("js", new Date());
+  gtag("config", "G-S5X9DRGJ10");
+</script>
+</head>
+<body>
+
+<!-- ── NAVIGATION ──────────────────────────────────────────────── -->
+<nav>
+  <div class="nav-logo">
+    <a href="index.html">
+      <span class="nav-logo-name">Yield Horizon Hospitality</span>
+      <span class="nav-logo-sub">Revenue Intelligence</span>
+    </a>
+  </div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="intelligence.html">Intelligence</a></li>
+    <li><a href="journal.html" class="active">Journal</a></li>
+    <li><a href="about.html">Methodology</a></li>
+    <li><a href="index.html#contact" class="nav-cta">Request an Audit</a></li>
+  </ul>
+  <div class="nav-hamburger" onclick="document.querySelector('.nav-links').classList.toggle('nav-open')">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- ── PAGE HERO ───────────────────────────────────────────────── -->
+<section class="page-hero">
+  <div class="page-hero-grid"></div>
+  <div class="page-hero-gradient"></div>
+  <div class="page-hero-inner">
+    <div class="page-hero-tag fade-up">
+      <span class="label">The Yield Horizon Journal — Operational Intelligence, Published</span>
+    </div>
+    <h1 class="page-hero-title fade-up fade-up-delay-1">
+      The thinking behind<br>
+      <em>the yield.</em>
+    </h1>
+    <p class="page-hero-body fade-up fade-up-delay-2">
+      Market analysis, operational methodology, and strategic frameworks for independent hospitality operators. Not content marketing. Not recycled wisdom. The same caliber of thinking that drives our fractional partnerships, published for the operators who demand it.
+    </p>
+  </div>
+</section>
+
+<div class="gold-rule rule-draw"></div>
+
+<!-- ── FILTER BAR ──────────────────────────────────────────────── -->
+<div class="filter-bar">
+  <div class="filter-inner">
+    <ul class="filter-categories">
+      <li class="filter-cat active" onclick="filterArticles(this, 'all')">All</li>
+      <li class="filter-cat" onclick="filterArticles(this, 'rate')">Rate Architecture</li>
+      <li class="filter-cat" onclick="filterArticles(this, 'operations')">Operations</li>
+      <li class="filter-cat" onclick="filterArticles(this, 'strategy')">Strategy</li>
+    </ul>
+    <input type="text" class="filter-search" placeholder="Search the Journal..." oninput="searchArticles(this.value)">
+  </div>
+</div>
+
+<!-- ── JOURNAL CONTENT ─────────────────────────────────────────── -->
+<div class="journal-layout">
+
+  <!-- ── MAIN COLUMN ─────────────────── -->
+  <main>
+    <!-- Featured -->
+    <article class="featured fade-up" data-category="operations">
+      <div class="featured-tag">
+        <span>Operations</span>
+        <span class="featured-tag-line"></span>
+        <span style="color: var(--slate-lt)">Most Read</span>
+      </div>
+      <h2 class="featured-title"><a href="article-airbnb-cleaning-checklist.html" style="color: inherit; text-decoration: none;">Airbnb Cleaning Checklist: The Professional Turnover Standard</a></h2>
+      <p class="featured-excerpt">
+        A single hair in the shower costs more than a broken appliance. The appliance generates a maintenance request. The hair generates a 4-star review that sits on your listing permanently. The difference between a property that consistently earns 5-star cleanliness scores and one that fluctuates is not effort — it is whether the turnover follows a documented, verifiable standard. This is that standard.
+      </p>
+      <div class="featured-meta">
+        <span class="featured-meta-item">March 20, 2026</span>
+        <span class="featured-meta-dot"></span>
+        <span class="featured-meta-item">10 min read</span>
+        <span class="featured-meta-dot"></span>
+        <a href="article-airbnb-cleaning-checklist.html" class="featured-read">Read the Full Protocol →</a>
+      </div>
+    </article>
+
+    <!-- Article List -->
+    <div class="article-list">
+      <article class="article-item fade-up" data-category="rate">
+        <div class="article-tag">
+          <span>Competitive Intelligence</span>
+          <span style="color:var(--slate-lt); margin-left: 0.5rem" class="article-tag-date">Apr 16, 2026</span>
+        </div>
+        <h3 class="article-title"><a href="article-comp-set-analysis.html" style="color: inherit; text-decoration: none;">Comp Set Analysis: How Hotels and Hosts Should Track Competitors</a></h3>
+        <p class="article-excerpt">You are not competing against every listing in your market. You are competing against 4 to 6 properties. The same competitive benchmarking methodology used by professional hotel revenue managers, adapted for independent operators. Build your comp set in 30 minutes. Track it in 15 minutes per week.</p>
+        <a href="article-comp-set-analysis.html" class="article-read">Continue Reading &rarr;</a>
+      </article>
+
+      <article class="article-item fade-up" data-category="operations">
+        <div class="article-tag">
+          <span>Operations</span>
+          <span style="color:var(--slate-lt); margin-left: 0.5rem" class="article-tag-date">Apr 9, 2026</span>
+        </div>
+        <h3 class="article-title"><a href="article-house-manual.html" style="color: inherit; text-decoration: none;">How to Create a House Manual That Reduces Guest Questions by 80%</a></h3>
+        <p class="article-excerpt">Most house manuals are written for the host, not the guest. Here is how to structure one around the guest's journey so that every question is answered before it is asked.</p>
+        <a href="article-house-manual.html" class="article-read">Continue Reading &rarr;</a>
+      </article>
+
+      <article class="article-item fade-up" data-category="operations">
+        <div class="article-tag">
+          <span>Operations</span>
+          <span style="color:var(--slate-lt); margin-left: 0.5rem" class="article-tag-date">Apr 6, 2026</span>
+        </div>
+        <h3 class="article-title"><a href="article-check-in-checklist.html" style="color: inherit; text-decoration: none;">The Check-In Checklist: 15 Things to Verify Before Every Guest</a></h3>
+        <p class="article-excerpt">The 30 minutes between your turnover team leaving and your guest arriving is where 4-star reviews are born. These 15 verification points are what separate operators who catch problems from ones who read about them in reviews.</p>
+        <a href="article-check-in-checklist.html" class="article-read">Continue Reading &rarr;</a>
+      </article>
+
+      <article class="article-item fade-up" data-category="operations">
+        <div class="article-tag">
+          <span>Operations</span>
+          <span style="color:var(--slate-lt); margin-left: 0.5rem" class="article-tag-date">Apr 6, 2026</span>
+        </div>
+        <h3 class="article-title"><a href="article-guest-communication-templates.html" style="color: inherit; text-decoration: none;">Guest Communication Templates That Get 5-Star Reviews</a></h3>
+        <p class="article-excerpt">The review is not written at checkout. It is constructed across seven communication touchpoints that begin before the guest arrives. Here are the messages that produce 5-star reviews consistently.</p>
+        <a href="article-guest-communication-templates.html" class="article-read">Continue Reading &rarr;</a>
+      </article>
+
+      <article class="article-item fade-up" data-category="strategy">
+        <div class="article-tag">
+          <span>Strategy</span>
+          <span style="color:var(--slate-lt); margin-left: 0.5rem" class="article-tag-date">Apr 4, 2026</span>
+        </div>
+        <h3 class="article-title"><a href="article-boutique-hotel-vs-airbnb.html" style="color: inherit; text-decoration: none;">Boutique Hotel vs. Airbnb: Which Revenue Model Wins?</a></h3>
+        <p class="article-excerpt">They compete for the same guest. But their revenue models work differently. The operators who capture the most revenue in the next decade will borrow the best practices from both sides and build something neither model offers on its own.</p>
+        <a href="article-boutique-hotel-vs-airbnb.html" class="article-read">Continue Reading &rarr;</a>
+      </article>
+
+      <article class="article-item fade-up" data-category="rate">
+        <div class="article-tag">
+          <span>Rate Architecture</span>
+          <span style="color:var(--slate-lt); margin-left: 0.5rem" class="article-tag-date">Apr 1, 2026</span>
+        </div>
+        <h3 class="article-title"><a href="article-str-pricing-strategy.html" style="color: inherit; text-decoration: none;">How to Price Your STR Without a Revenue Manager</a></h3>
+        <p class="article-excerpt">You do not need a revenue manager or expensive software to price your short term rental correctly. You need a framework, five data points, and 15 minutes every Monday morning. Here is the same methodology independent hotels use, adapted for operators managing 1 to 40 properties.</p>
+        <a href="article-str-pricing-strategy.html" class="article-read">Continue Reading &rarr;</a>
+      </article>
+
+      <article class="article-item fade-up" data-category="operations">
+        <div class="article-tag">
+          <span>Operations</span>
+          <span style="color:var(--slate-lt); margin-left: 0.5rem" class="article-tag-date">Mar 30, 2026</span>
+        </div>
+        <h3 class="article-title"><a href="article-operators-toolkit.html" style="color: inherit; text-decoration: none;">The Operator's Toolkit: What You Actually Need to Run an STR</a></h3>
+        <p class="article-excerpt">Search "short term rental tools" and you will find a list of software subscriptions. But the operators with the highest RevPAR do not win because of their tech stack. They win because of their operational systems. Here are the six that matter.</p>
+        <a href="article-operators-toolkit.html" class="article-read">Continue Reading &rarr;</a>
+      </article>
+
+      <article class="article-item fade-up" data-category="rate">
+        <div class="article-tag">
+          <span>Rate Architecture</span>
+          <span style="color:var(--slate-lt); margin-left: 0.5rem" class="article-tag-date">Mar 27, 2026</span>
+        </div>
+        <h3 class="article-title"><a href="article-str-revenue-metrics.html" style="color: inherit; text-decoration: none;">5 Revenue Metrics Every STR Host Should Track Weekly</a></h3>
+        <p class="article-excerpt">Most hosts track occupancy and nightly rate. That is like driving a car using only the speedometer. These five numbers, checked weekly, give you a complete picture of your property's financial health and tell you exactly what to adjust and when.</p>
+        <a href="article-str-revenue-metrics.html" class="article-read">Continue Reading &rarr;</a>
+      </article>
+
+      <article class="article-item fade-up" data-category="operations">
+        <div class="article-tag">
+          <span>Operations</span>
+          <span style="color:var(--slate-lt); margin-left: 0.5rem" class="article-tag-date">Mar 26, 2026</span>
+        </div>
+        <h3 class="article-title"><a href="article-guest-experience-guide.html" style="color: inherit; text-decoration: none;">How to Build a Guest Experience Guide That Earns 5-Star Reviews</a></h3>
+        <p class="article-excerpt">The difference between a 4-star review and a 5-star review is rarely the mattress. It is whether the guest had a question that should have been answered before they arrived. This article walks through the 15-section framework that reduces Message Friction to near zero.</p>
+        <a href="article-guest-experience-guide.html" class="article-read">Continue Reading &rarr;</a>
+      </article>
+
+      <article class="article-item fade-up" data-category="rate">
+        <div class="article-tag">
+          <span>Rate Architecture</span>
+          <span style="color:var(--slate-lt); margin-left: 0.5rem" class="article-tag-date">Mar 21, 2026</span>
+        </div>
+        <h3 class="article-title"><a href="article-pricing-gap-independent-operators.html" style="color: inherit; text-decoration: none;">The Pricing Gap: Why Independent Operators Leave $11,000 Per Year on the Table</a></h3>
+        <p class="article-excerpt">There is a specific dollar amount that separates what your property earns from what it should earn. For most independent operators, that number falls between $15 and $45 per occupied night. This analysis quantifies the gap, identifies five structural causes, and presents the weekly rhythm that closes it.</p>
+        <a href="article-pricing-gap-independent-operators.html" class="article-read">Continue Reading &rarr;</a>
+      </article>
+
+      <article class="article-item fade-up" data-category="rate">
+        <div class="article-tag">
+          <span>Rate Architecture</span>
+          <span style="color:var(--slate-lt); margin-left: 0.5rem" class="article-tag-date">Mar 17, 2026</span>
+        </div>
+        <h3 class="article-title"><a href="article-how-to-price-your-airbnb.html" style="color: inherit; text-decoration: none;">How to Price Your Airbnb: A Revenue Manager's Framework</a></h3>
+        <p class="article-excerpt">Most independent hosts price their Airbnb the same way: they search for similar listings, pick a number that feels right, and leave it there. It is the single most expensive mistake an operator can make. Here is the systematic methodology professional revenue managers use.</p>
+        <a href="article-how-to-price-your-airbnb.html" class="article-read">Continue Reading &rarr;</a>
+      </article>
+    </div>
+  </main>
+
+  <!-- ── SIDEBAR ─────────────────────── -->
+  <aside class="sidebar">
+
+    <!-- Newsletter -->
+    <div class="sidebar-newsletter">
+      <div class="sidebar-nl-tag">The Yield Horizon Briefing</div>
+      <h3 class="sidebar-nl-title">Weekly intelligence.<br><em>No filler.</em></h3>
+      <p class="sidebar-nl-body">Market observations, methodology, and vetted tool evaluations delivered to operators who refuse to guess.</p>
+      <div class="sidebar-nl-form">
+        <a href="https://yieldhorizonbriefing.beehiiv.com/subscribe?utm_source=yhh&utm_medium=journal-sidebar&utm_campaign=matrix" target="_blank" class="sidebar-nl-submit" style="display:inline-block;text-align:center;text-decoration:none;width:100%;padding:0.8rem 1.25rem;">Get the Matrix</a>
+        <p class="sidebar-nl-note">No spam. Unsubscribe in one click.</p>
+      </div>
+    </div>
+
+    <!-- Topics -->
+    <div class="sidebar-topics">
+      <div class="sidebar-section-title">Topics</div>
+      <div class="topic-list">
+        <div class="topic-item" onclick="filterArticles(null, 'rate')">
+          <span class="topic-name">Rate Architecture</span>
+          <span class="topic-count">4</span>
+        </div>
+        <div class="topic-item" onclick="filterArticles(null, 'operations')">
+          <span class="topic-name">Operations</span>
+          <span class="topic-count">6</span>
+        </div>
+        <div class="topic-item" onclick="filterArticles(null, 'strategy')">
+          <span class="topic-name">Strategy</span>
+          <span class="topic-count">1</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Featured Instrument -->
+    <div class="sidebar-instrument">
+      <div class="sidebar-inst-tag">Featured Instrument</div>
+      <h3 class="sidebar-inst-name">The Turnover Standard</h3>
+      <p class="sidebar-inst-desc">The complete quality assurance system: an 18-page standards guide covering every room and surface, plus a 130-item printable checklist with sign-off signatures, time tracking, and photo documentation protocol.</p>
+      <div class="sidebar-inst-footer">
+        <span class="sidebar-inst-price">$67</span>
+        <a href="https://yieldhorizon.gumroad.com/l/zxzngt" target="_blank" class="sidebar-inst-cta">Acquire →</a>
+      </div>
+    </div>
+
+    <!-- Recent Articles -->
+    <div class="sidebar-recent">
+      <div class="sidebar-section-title">Recent</div>
+      <div class="recent-list">
+        <div class="recent-item">
+          <div class="recent-item-tag">Operations</div>
+          <div class="recent-item-title"><a href="article-house-manual.html" style="color:inherit;text-decoration:none;">How to Create a House Manual That Reduces Guest Questions by 80%</a></div>
+        </div>
+        <div class="recent-item">
+          <div class="recent-item-tag">Operations</div>
+          <div class="recent-item-title"><a href="article-check-in-checklist.html" style="color:inherit;text-decoration:none;">The Check-In Checklist: 15 Things to Verify Before Every Guest</a></div>
+        </div>
+        <div class="recent-item">
+          <div class="recent-item-tag">Operations</div>
+          <div class="recent-item-title"><a href="article-guest-communication-templates.html" style="color:inherit;text-decoration:none;">Guest Communication Templates That Get 5-Star Reviews</a></div>
+        </div>
+        <div class="recent-item">
+          <div class="recent-item-tag">Strategy</div>
+          <div class="recent-item-title"><a href="article-boutique-hotel-vs-airbnb.html" style="color:inherit;text-decoration:none;">Boutique Hotel vs. Airbnb: Which Revenue Model Wins?</a></div>
+        </div>
+      </div>
+    </div>
+
+  </aside>
+</div>
+
+<!-- ── FOOTER ──────────────────────────────────────────────────── -->
+<!-- ── COMP-SET SCORING MATRIX (LEAD MAGNET) ──────────────────── -->
+<section class="briefing-cta">
+  <div class="briefing-inner">
+    <span class="briefing-label">Free Instrument · Comp-Set Scoring Matrix</span>
+    <h2 class="briefing-title">Most operators are pricing<br>against the <em>wrong comp set.</em></h2>
+    <p class="briefing-body">The Comp-Set Scoring Matrix is the weighted methodology We use to identify the 4 to 6 properties that actually constrain your rate, and the ones you have been pricing against by accident. Twelve scoring criteria. One worksheet. Delivered with your first issue of the Yield Horizon Briefing.</p>
+    <a href="https://yieldhorizonbriefing.beehiiv.com/subscribe?utm_source=yhh&utm_medium=briefing-cta&utm_campaign=matrix" target="_blank" rel="noopener" class="briefing-button">Get the Matrix</a>
+    <p class="briefing-disclaimer">One insight per issue. No filler. Unsubscribe in one click.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-left">
+    <span class="footer-name">Yield Horizon Hospitality</span>
+    <span class="footer-tagline">Twenty Years of Intelligence. One Platform. Total Pricing Confidence.</span>
+  </div>
+  <div class="footer-right">
+    &copy; 2026 Yield Horizon Hospitality. All rights reserved.<br>
+    <a href="/cdn-cgi/l/email-protection#d7a4a3a5b6a3b2b0ae97aebeb2bbb3bfb8a5beadb8b9bfb8a4a7bea3b6bbbea3aef9b9b2a3"><span class="__cf_email__" data-cfemail="cab9beb8abbeafadb38ab3a3afa6aea2a5b8a3b0a5a4a2a5b9baa3beaba6a3beb3e4a4afbe">[email&#160;protected]</span></a>
+  </div>
+</footer>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+  document.body.classList.add('js-loaded');
+
+  // Intersection Observer
+  const animEls = document.querySelectorAll('.fade-up, .rule-draw');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -20px 0px' });
+  animEls.forEach(el => observer.observe(el));
+
+  setTimeout(() => {
+    document.querySelectorAll('.fade-up, .rule-draw').forEach(el => el.classList.add('visible'));
+  }, 1500);
+
+  // Nav scroll
+  const nav = document.querySelector('nav');
+  window.addEventListener('scroll', () => {
+    nav.style.padding = window.scrollY > 60 ? '0.9rem 4rem' : '1.25rem 4rem';
+  }, { passive: true });
+
+  // Category filtering
+  function filterArticles(btn, category) {
+    // Update filter bar active state
+    document.querySelectorAll('.filter-cat').forEach(c => c.classList.remove('active'));
+    if (btn) {
+      btn.classList.add('active');
+    } else {
+      // Find matching filter bar button
+      document.querySelectorAll('.filter-cat').forEach(c => {
+        if (c.textContent.toLowerCase().replace(/\s/g,'').includes(category) || 
+            (category === 'all' && c.textContent === 'All')) {
+          c.classList.add('active');
+        }
+      });
+    }
+
+    // Filter articles
+    const articles = document.querySelectorAll('.article-item, .featured');
+    articles.forEach(a => {
+      if (category === 'all' || a.dataset.category === category) {
+        a.style.display = '';
+      } else {
+        a.style.display = 'none';
+      }
+    });
+  }
+
+  // Search
+  function searchArticles(query) {
+    const q = query.toLowerCase().trim();
+    const articles = document.querySelectorAll('.article-item, .featured');
+    articles.forEach(a => {
+      const text = a.textContent.toLowerCase();
+      a.style.display = (!q || text.includes(q)) ? '' : 'none';
+    });
+    // Reset category filter
+    if (q) {
+      document.querySelectorAll('.filter-cat').forEach(c => c.classList.remove('active'));
+    } else {
+      document.querySelector('.filter-cat').classList.add('active');
+    }
+  }
+
+  // Sidebar newsletter
+  function handl

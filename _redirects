@@ -1,0 +1,26 @@
+# Yield Horizon Hospitality — Netlify Redirects
+# Purpose: Consolidate SEO authority by 301-redirecting no-extension URLs
+# to their canonical .html counterparts. Prevents duplicate indexing.
+
+# ===== ARTICLE REDIRECTS =====
+/article-airbnb-cleaning-checklist          /article-airbnb-cleaning-checklist.html          301
+/article-how-to-price-your-airbnb           /article-how-to-price-your-airbnb.html           301
+/article-str-revenue-metrics                /article-str-revenue-metrics.html                301
+/article-boutique-hotel-vs-airbnb           /article-boutique-hotel-vs-airbnb.html           301
+/article-guest-communication-templates      /article-guest-communication-templates.html      301
+/article-guest-experience-guide             /article-guest-experience-guide.html             301
+/article-operators-toolkit                  /article-operators-toolkit.html                  301
+/article-str-pricing-strategy               /article-str-pricing-strategy.html               301
+/article-pricing-gap-independent-operators  /article-pricing-gap-independent-operators.html  301
+
+# ===== CORE PAGE REDIRECTS =====
+/intelligence                               /intelligence.html                               301
+/journal                                    /journal.html                                    301
+/about                                      /about.html                                      301
+/methodology                                /about.html                                      301
+
+# ===== NOTES =====
+# Add new article redirects here as you publish new content.
+# Format: /url-without-extension   /url-with-extension.html   301
+# Status code 301 = permanent redirect (passes SEO authority).
+# Status code 302 = temporary redirect (does NOT pass SEO authority) — do not use.

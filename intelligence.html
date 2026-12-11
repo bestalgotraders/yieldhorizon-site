@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Intelligence Library | Yield Horizon Hospitality</title>
+<meta name="description" content="Pricing tools, AI prompt collections and books for short-term rental operators, starting with the free Comp-Set Scoring Matrix from Yield Horizon Hospitality.">
+<link rel="canonical" href="https://yieldhorizonhospitality.net/intelligence">
+<meta name="google-site-verification" content="a3FlorYSWCycxmzliUyoq9D8Xn_gl-4Q_AoISuI7yO8">
+<meta property="og:title" content="Intelligence Library | Yield Horizon Hospitality">
+<meta property="og:description" content="Pricing tools and books for short-term rental operators, starting with a free Comp-Set Scoring Matrix.">
+<meta property="og:site_name" content="Yield Horizon Hospitality">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yieldhorizonhospitality.net/intelligence">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-S5X9DRGJ10"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-S5X9DRGJ10');
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --navy: #0D1E3C;
+    --navy-mid: #162847;
+    --navy-light: #1E3456;
+    --gold: #B8963E;
+    --gold-lt: #D4AE5A;
+    --gold-dim: #7A6128;
+    --slate: #4A5568;
+    --slate-lt: #718096;
+    --ivory: #F5F3EE;
+    --ivory-dark: #EDE8DF;
+    --white: #FFFFFF;
+    --text-body: #2D3748;
+    --max: 1140px;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body {
+    font-family: 'DM Sans', sans-serif; font-weight: 400;
+    background: var(--ivory); color: var(--text-body);
+    line-height: 1.7; overflow-x: hidden;
+  }
+  body::before {
+    content: ''; position: fixed; inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none; z-index: 0; opacity: 0.5;
+  }
+  a { color: inherit; }
+  [id] { scroll-margin-top: 88px; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 4rem; position: relative; z-index: 1; }
+  h1, h2, h3 { font-family: 'Cormorant Garamond', Georgia, serif; color: var(--navy); }
+  h1 em, h2 em { font-style: italic; color: var(--gold); }
+
+  /* Labels: mono, gold, with a short rule */
+  .eyebrow, .label {
+    font-family: 'DM Mono', monospace; font-size: 0.68rem; font-weight: 400;
+    letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold);
+  }
+  .eyebrow { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem; }
+  .eyebrow::before { content: ''; height: 1px; width: 40px; background: var(--gold); opacity: 0.5; flex-shrink: 0; }
+
+  /* Nav (from the Journal) */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1.25rem 4rem;
+    background: rgba(13, 30, 60, 0.97);
+    border-bottom: 1px solid rgba(184, 150, 62, 0.2);
+    backdrop-filter: blur(12px);
+  }
+  .nav-logo a { display: flex; flex-direction: column; gap: 2px; text-decoration: none; }
+  .nav-logo-name {
+    font-family: 'Cormorant Garamond', serif; font-weight: 600;
+    font-size: 1.1rem; color: var(--white); letter-spacing: 0.06em; text-transform: uppercase;
+  }
+  .nav-logo-sub {
+    font-family: 'DM Mono', monospace; font-size: 0.58rem;
+    letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold);
+  }
+  .nav-links { display: flex; gap: 2.5rem; list-style: none; align-items: center; }
+  .nav-links a {
+    font-family: 'DM Mono', monospace; font-size: 0.7rem;
+    letter-spacing: 0.12em; text-transform: uppercase;
+    color: rgba(255,255,255,0.6); text-decoration: none; transition: color 0.2s;
+  }
+  .nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--gold); }
+  .nav-links .nav-cta {
+    color: var(--navy); background: var(--gold);
+    padding: 0.55rem 1.25rem; transition: background 0.2s;
+  }
+  .nav-links .nav-cta:hover { background: var(--gold-lt); color: var(--navy); }
+  .nav-hamburger {
+    display: none; flex-direction: column; gap: 5px; cursor: pointer;
+    padding: 4px; z-index: 201; background: none; border: none;
+  }
+  .nav-hamburger span { display: block; width: 22px; height: 1.5px; background: var(--white); }
+
+  /* Hero (the Journal's page hero) */
+  .hero {
+    background: var(--navy); color: var(--white);
+    padding: 10rem 0 5rem; position: relative; overflow: hidden;
+  }
+  .hero-grid {
+    position: absolute; inset: 0; pointer-events: none;
+    background-image:
+      linear-gradient(rgba(184,150,62,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(184,150,62,0.04) 1px, transparent 1px);
+    background-size: 80px 80px;
+  }
+  .hero-grid::after {
+    content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 50%;
+    background: linear-gradient(to top, var(--navy) 30%, transparent);
+  }
+  .hero h1 {
+    font-weight: 300; font-size: clamp(2.6rem, 5vw, 4.6rem); line-height: 1.05;
+    letter-spacing: -0.02em; color: var(--white); max-width: 840px; margin-bottom: 2rem;
+  }
+  .hero p.lead {
+    font-size: 1.05rem; font-weight: 300; line-height: 1.8;
+    color: rgba(255,255,255,0.6); max-width: 640px; margin-bottom: 2.5rem;
+  }
+  .hero-split { display: grid; grid-template-columns: 1.4fr 1fr; gap: 0 4rem; align-items: end; }
+  .hero-split h1 { font-size: clamp(2.4rem, 4.4vw, 4rem); }
+  .hero-facts {
+    display: flex; flex-wrap: wrap; gap: 3rem; margin-top: 3.5rem; padding-top: 2rem;
+    border-top: 1px solid rgba(184,150,62,0.25); grid-column: 1 / -1;
+  }
+  .hero-facts div {
+    font-family: 'DM Mono', monospace; font-size: 0.62rem; letter-spacing: 0.12em;
+    text-transform: uppercase; color: rgba(255,255,255,0.45);
+  }
+  .hero-facts strong {
+    display: block; margin-bottom: 0.35rem;
+    font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 1.7rem;
+    letter-spacing: 0; text-transform: none; color: var(--gold);
+  }
+
+  /* Buttons */
+  .btn {
+    display: inline-block; text-decoration: none; cursor: pointer;
+    font-family: 'DM Mono', monospace; font-size: 0.72rem; font-weight: 500;
+    letter-spacing: 0.16em; text-transform: uppercase;
+    padding: 1rem 2.25rem; transition: background 0.2s, border-color 0.2s, color 0.2s;
+  }
+  .btn-gold { background: var(--gold); color: var(--navy); }
+  .btn-gold:hover { background: var(--gold-lt); }
+  .btn-ghost { border: 1px solid rgba(255,255,255,0.25); color: var(--white); margin-left: 0.75rem; }
+  .btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+
+  /* Sections */
+  section { padding: 6rem 0; position: relative; }
+  section h2 {
+    font-weight: 300; font-size: clamp(2rem, 3.6vw, 3rem); line-height: 1.1;
+    letter-spacing: -0.02em; margin-bottom: 1.5rem; max-width: 780px;
+  }
+  section p.intro {
+    font-size: 1.05rem; font-weight: 300; line-height: 1.85;
+    color: var(--slate); max-width: 700px; margin-bottom: 3rem;
+  }
+  .alt { background: var(--white); border-top: 1px solid var(--ivory-dark); border-bottom: 1px solid var(--ivory-dark); }
+
+  /* Editorial columns */
+  .signs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2.75rem 4rem; }
+  .sign { border-top: 1px solid var(--navy); padding-top: 1.5rem; }
+  .sign h3 { font-weight: 600; font-size: 1.4rem; line-height: 1.25; margin-bottom: 0.6rem; }
+  .sign p { color: var(--slate); font-size: 0.95rem; font-weight: 300; line-height: 1.8; }
+
+  /* Numbered panels on a hairline grid */
+  .grid-3, .grid-4 {
+    display: grid; gap: 1px; background: var(--ivory-dark); border: 1px solid var(--ivory-dark);
+  }
+  .grid-3 { grid-template-columns: repeat(3, 1fr); }
+  .grid-4 { grid-template-columns: repeat(4, 1fr); }
+  .card { background: var(--white); padding: 2.25rem 2rem; }
+  .alt .card { background: var(--ivory); }
+  .card .num {
+    display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.25rem;
+    font-family: 'DM Mono', monospace; font-size: 0.68rem; letter-spacing: 0.18em; color: var(--gold);
+  }
+  .card .num::after { content: ''; height: 1px; width: 28px; background: var(--gold); opacity: 0.45; }
+  .card h3 { font-weight: 600; font-size: 1.35rem; line-height: 1.25; margin-bottom: 0.6rem; }
+  .card p { color: var(--slate); font-size: 0.92rem; font-weight: 300; line-height: 1.8; }
+  .card p strong { display: block; margin-bottom: 0.35rem; color: var(--navy); font-weight: 500; }
+
+  /* Price box */
+  .offer { display: grid; grid-template-columns: 1.3fr 1fr; gap: 4rem; align-items: start; }
+  .price-box {
+    background: var(--navy-mid); color: var(--white);
+    border: 1px solid rgba(184,150,62,0.35); padding: 2.5rem 2.25rem; position: relative;
+  }
+  .price-box .price {
+    font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 4.2rem;
+    line-height: 1; color: var(--white); margin: 0.9rem 0 0.6rem;
+  }
+  .price-box .was { font-size: 0.85rem; font-weight: 300; color: rgba(255,255,255,0.5); margin-bottom: 1.25rem; }
+  .price-box ul { list-style: none; margin: 1.25rem 0 1.75rem; }
+  .price-box li {
+    padding: 0.7rem 0 0.7rem 1.75rem; position: relative; font-size: 0.9rem; font-weight: 300;
+    color: rgba(255,255,255,0.75); border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+  .price-box li::before { content: ''; position: absolute; left: 0; top: 50%; width: 12px; height: 1px; background: var(--gold); }
+  .price-box .btn { display: block; text-align: center; }
+  .price-box .note { font-size: 0.8rem; font-weight: 300; line-height: 1.7; color: rgba(255,255,255,0.45); margin-top: 1.25rem; }
+
+  /* Steps */
+  .steps { counter-reset: step; list-style: none; }
+  .steps li { counter-increment: step; position: relative; border-top: 1px solid var(--ivory-dark); padding: 1.5rem 0 1.5rem 3.5rem; }
+  .steps li::before {
+    content: counter(step, decimal-leading-zero); position: absolute; left: 0; top: 1.85rem;
+    font-family: 'DM Mono', monospace; font-size: 0.68rem; letter-spacing: 0.14em; color: var(--gold);
+  }
+  .steps h3 { font-weight: 600; font-size: 1.3rem; margin-bottom: 0.3rem; }
+  .steps p { color: var(--slate); font-size: 0.92rem; font-weight: 300; line-height: 1.8; }
+  .steps-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2.5rem; margin-top: 1rem; }
+  .steps-row li { padding: 3rem 0 0; border-top: 1px solid var(--navy); }
+  .steps-row li::before { top: 1.2rem; }
+
+  /* Fit */
+  .fit { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--ivory-dark); border: 1px solid var(--ivory-dark); }
+  .fit .card ul { list-style: none; margin-top: 0.75rem; }
+  .fit .card li { padding: 0.75rem 0; color: var(--slate); font-size: 0.92rem; font-weight: 300; border-bottom: 1px solid var(--ivory-dark); }
+  .fit .card li:last-child { border-bottom: none; }
+
+  /* FAQ */
+  .faq details { border-bottom: 1px solid var(--ivory-dark); padding: 1.4rem 0; max-width: 860px; }
+  .faq details:first-of-type { border-top: 1px solid var(--ivory-dark); }
+  .faq summary {
+    cursor: pointer; list-style: none; padding-right: 2rem; position: relative;
+    font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 1.3rem; color: var(--navy);
+  }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after {
+    content: '+'; position: absolute; right: 0; top: 0;
+    font-family: 'DM Mono', monospace; font-size: 1.1rem; color: var(--gold);
+  }
+  .faq details[open] summary::after { content: '2'; }
+  .faq details p { color: var(--slate); font-weight: 300; line-height: 1.85; margin-top: 0.75rem; max-width: 760px; }
+
+  /* Navy band and form */
+  .contact { background: var(--navy); color: var(--white); overflow: hidden; }
+  .contact::before {
+    content: ''; position: absolute; inset: 0; pointer-events: none;
+    background-image:
+      linear-gradient(rgba(184,150,62,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(184,150,62,0.04) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+  .contact h2 { color: var(--white); }
+  .contact p.intro { color: rgba(255,255,255,0.6); }
+  form { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem 1.5rem; max-width: 820px; }
+  form .full { grid-column: 1 / -1; }
+  label {
+    display: block; margin-bottom: 0.5rem;
+    font-family: 'DM Mono', monospace; font-size: 0.6rem; letter-spacing: 0.14em;
+    text-transform: uppercase; color: rgba(255,255,255,0.55);
+  }
+  input, select, textarea {
+    width: 100%; padding: 0.85rem 1rem; border-radius: 0;
+    background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12);
+    color: var(--white); font-family: 'DM Sans', sans-serif; font-size: 0.95rem;
+    outline: none; transition: border-color 0.2s;
+  }
+  input::placeholder, textarea::placeholder { color: rgba(255,255,255,0.3); }
+  input:focus, select:focus, textarea:focus { border-color: var(--gold); }
+  select option { background: var(--navy); color: var(--white); }
+  textarea { min-height: 120px; resize: vertical; }
+  button[type=submit] { border: none; }
+  .hidden { display: none; }
+  .form-note { font-size: 0.82rem; font-weight: 300; color: rgba(255,255,255,0.45); margin-top: 1rem; }
+  .form-note a { color: var(--gold); }
+
+  /* Facts table */
+  table.facts { width: 100%; max-width: 860px; border-collapse: collapse; background: var(--white); border: 1px solid var(--ivory-dark); }
+  table.facts th, table.facts td { text-align: left; padding: 1.1rem 1.4rem; border-bottom: 1px solid var(--ivory-dark); vertical-align: top; }
+  table.facts tr:last-child th, table.facts tr:last-child td { border-bottom: none; }
+  table.facts th {
+    width: 190px; padding-top: 1.35rem; font-weight: 400;
+    font-family: 'DM Mono', monospace; font-size: 0.62rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold);
+  }
+  table.facts td { color: var(--slate); font-size: 0.95rem; font-weight: 300; }
+
+  /* Products */
+  ul.ticks { list-style: none; margin-top: -1.5rem; }
+  ul.ticks li { padding: 0.8rem 0 0.8rem 1.75rem; position: relative; color: var(--slate); font-weight: 300; border-bottom: 1px solid var(--ivory-dark); }
+  ul.ticks li::before { content: ''; position: absolute; left: 0; top: 50%; width: 12px; height: 1px; background: var(--gold); }
+  .flagship {
+    display: flex; justify-content: space-between; align-items: center; gap: 2rem;
+    background: var(--navy); color: var(--white); padding: 2.25rem 2.5rem; margin-bottom: 1.5rem;
+    border: 1px solid rgba(184,150,62,0.3);
+  }
+  .flagship h3 { color: var(--white); font-weight: 500; font-size: 1.7rem; margin-bottom: 0.3rem; }
+  .flagship p { color: rgba(255,255,255,0.55); font-size: 0.92rem; font-weight: 300; }
+  .flagship .buy { display: flex; align-items: center; gap: 1.5rem; flex-shrink: 0; }
+  .flagship .tag { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 2.4rem; color: var(--gold); }
+  .products .card { display: flex; flex-direction: column; }
+  .products .card p { flex-grow: 1; }
+  .products .card .buy {
+    display: flex; justify-content: space-between; align-items: center;
+    margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--ivory-dark);
+  }
+  .products .card .buy + .buy { margin-top: 0; }
+  .products .tag { font-family: 'DM Mono', monospace; font-size: 0.85rem; font-weight: 500; color: var(--navy); }
+  .products .buy a {
+    font-family: 'DM Mono', monospace; font-size: 0.62rem; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--gold); text-decoration: none; border-bottom: 1px solid rgba(184,150,62,0.35);
+    padding-bottom: 2px; transition: border-color 0.2s;
+  }
+  .products .buy a:hover { border-color: var(--gold); }
+
+  /* Secondary */
+  .secondary { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--ivory-dark); border: 1px solid var(--ivory-dark); }
+  .alt .secondary { gap: 4rem; background: none; border: none; }
+  .secondary .card a:not(.btn) {
+    font-family: 'DM Mono', monospace; font-size: 0.65rem; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--gold); text-decoration: none; border-bottom: 1px solid rgba(184,150,62,0.35); padding-bottom: 2px;
+  }
+  .secondary .card a:not(.btn):hover { border-color: var(--gold); }
+
+  /* Footer (from the Journal) */
+  footer {
+    background: var(--navy); padding: 3rem 4rem; position: relative; z-index: 1;
+    display: flex; align-items: flex-end; justify-content: space-between; gap: 2rem;
+    border-top: 1px solid rgba(184,150,62,0.15);
+  }
+  .footer-left { display: flex; flex-direction: column; gap: 0.5rem; }
+  .footer-name {
+    font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 1rem;
+    color: var(--white); letter-spacing: 0.04em; text-transform: uppercase;
+  }
+  .footer-tagline {
+    font-family: 'DM Mono', monospace; font-size: 0.55rem;
+    letter-spacing: 0.14em; text-transform: uppercase; color: rgba(184,150,62,0.6);
+  }
+  .footer-right {
+    font-family: 'DM Mono', monospace; font-size: 0.6rem; letter-spacing: 0.1em;
+    color: rgba(255,255,255,0.3); text-align: right; line-height: 2;
+  }
+  .footer-right a { color: rgba(255,255,255,0.5); text-decoration: none; margin-left: 1.25rem; text-transform: uppercase; transition: color 0.2s; }
+  .footer-right a:hover { color: var(--gold); }
+
+  @media (max-width: 1024px) {
+    .grid-4 { grid-template-columns: repeat(2, 1fr); }
+    .steps-row { grid-template-columns: repeat(2, 1fr); }
+    .hero-split { grid-template-columns: 1fr; gap: 3rem 0; }
+  }
+  @media (max-width: 900px) {
+    nav { padding: 1rem 1.5rem; }
+    .nav-links { display: none; }
+    .nav-links.nav-open {
+      display: flex; flex-direction: column; position: fixed; inset: 0;
+      background: rgba(13, 30, 60, 0.98); z-index: 200;
+      justify-content: flex-start; align-items: center; gap: 2rem; padding: 7rem 2rem 3rem;
+    }
+    .nav-links.nav-open a { font-size: 1rem; color: rgba(255,255,255,0.75); }
+    .nav-links.nav-open .nav-cta { color: var(--navy); padding: 0.8rem 2rem; font-size: 0.8rem; }
+    .nav-hamburger { display: flex; }
+    .wrap { padding: 0 1.5rem; }
+    .hero { padding: 8rem 0 3.5rem; }
+    section { padding: 4.5rem 0; }
+    .signs, .grid-3, .grid-4, .offer, .fit, .secondary, form, .steps-row { grid-template-columns: 1fr; }
+    .alt .secondary { gap: 2rem; }
+    .btn-ghost { margin: 0.75rem 0 0; }
+    .hero-facts { gap: 1.75rem; }
+    .flagship { flex-direction: column; align-items: flex-start; padding: 2rem 1.5rem; }
+    table.facts th { width: 110px; }
+    footer { flex-direction: column; align-items: center; text-align: center; padding: 2.5rem 1.5rem; }
+    .footer-right { text-align: center; }
+    .footer-right a { margin: 0 0.6rem; }
+  }
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="nav-logo">
+    <a href="/">
+      <span class="nav-logo-name">Yield Horizon Hospitality</span>
+      <span class="nav-logo-sub">Revenue Intelligence</span>
+    </a>
+  </div>
+  <ul class="nav-links">
+      <li><a href="/#audit">The Audit</a></li>
+      <li><a href="/intelligence" aria-current="page">Intelligence</a></li>
+      <li><a href="/journal">Journal</a></li>
+      <li><a href="/about">Methodology</a></li>
+      <li><a class="nav-cta" href="/#contact">Request an Audit</a></li>
+    </ul>
+  <button class="nav-hamburger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</nav>
+
+<main>
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="hero-grid"></div>
+    <div class="wrap">
+      <p class="eyebrow">Intelligence Library</p>
+      <h1>Tools and books for pricing your rentals <em>like a revenue manager.</em></h1>
+      <p class="lead">Everything here comes from the same frameworks we use in the Rate Strategy Audit, packaged so short-term rental owners and managers can run them on their own. Start with the free Comp-Set Scoring Matrix.</p>
+      <a class="btn btn-gold" href="#free">Get the Free Matrix</a>
+      <a class="btn btn-ghost" href="/#contact">Request an Audit</a>
+      <div class="hero-facts">
+        <div><strong>Free</strong>Comp-Set Scoring Matrix</div>
+        <div><strong>Self-serve</strong>Run the frameworks yourself</div>
+        <div><strong>On Kindle</strong>Rate Architecture, Kindle and PDF</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Free -->
+  <section id="free">
+    <div class="wrap offer">
+      <div>
+        <p class="eyebrow">Start here</p>
+        <h2>The Comp-Set Scoring Matrix</h2>
+        <p class="intro">Most hosts compare themselves to the three or four listings closest by. The matrix shows you how to build a real competitive set, score each property against yours, and see where your rate should sit. It is the first framework in every audit we run.</p>
+        <ul class="ticks">
+          <li>Scoring criteria for choosing and weighting comparable properties</li>
+          <li>A worksheet for scoring your set</li>
+          <li>The Rate Index framework for reading your position</li>
+          <li>A short guide to putting it to work</li>
+        </ul>
+      </div>
+      <aside class="price-box" aria-label="Free download">
+        <p class="label">Free download</p>
+        <p class="price">$0</p>
+        <p class="was">Email required. Delivered through Gumroad.</p>
+        <a class="btn btn-gold" href="https://yieldhorizon.gumroad.com/l/qgkltj">Get the Matrix</a>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Audit band -->
+  <section class="contact">
+    <div class="wrap">
+      <p class="eyebrow">Rather have it done for you?</p>
+      <h2>The Rate Strategy Audit applies every framework here to your units.</h2>
+      <p class="intro">A fixed-price audit for operators with 2 to 40 units: comp set, rate position, calendar rules, review signal and a 90-day pricing plan, in about ten business days.</p>
+      <a class="btn btn-gold" href="/#audit">See the Audit</a>
+      <a class="btn btn-ghost" href="/about">How the Method Works</a>
+    </div>
+  </section>
+
+  <!-- Operator's Suite -->
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">The Operator's Suite</p>
+      <h2>Six working tools for running your rentals.</h2>
+      <p class="intro">Buy the full suite, or only the tools you need.</p>
+      <div class="flagship">
+        <div>
+          <h3>The Complete Operator's Suite</h3>
+          <p>All six tools below in one package, with immediate access.</p>
+        </div>
+        <div class="buy">
+          <span class="tag">$497</span>
+          <a class="btn btn-gold" href="https://yieldhorizon.gumroad.com/l/igmid">Get the Suite</a>
+        </div>
+      </div>
+      <div class="grid-3 products">
+        <div class="card">
+          <h3>The Rate Architecture Workbook</h3>
+          <p>Set floor, base and ceiling rates by season and day type.</p>
+          <div class="buy"><span class="tag">$147</span><a href="https://yieldhorizon.gumroad.com/l/ivstes">Buy</a></div>
+        </div>
+        <div class="card">
+          <h3>The Guest Experience Codex</h3>
+          <p>Standards for the stay that earn the reviews a higher rate depends on.</p>
+          <div class="buy"><span class="tag">$97</span><a href="https://yieldhorizon.gumroad.com/l/kmmkt">Buy</a></div>
+        </div>
+        <div class="card">
+          <h3>The Guest Communication Protocol</h3>
+          <p>Messages for every stage of a booking, from inquiry to checkout.</p>
+          <div class="buy"><span class="tag">$97</span><a href="https://yieldhorizon.gumroad.com/l/vlxowd">Buy</a></div>
+        </div>
+        <div class="card">
+          <h3>The Property Launch Blueprint</h3>
+          <p>A plan for pricing and listing a new unit from its first booking.</p>
+          <div class="buy"><span class="tag">$97</span><a href="https://yieldhorizon.gumroad.com/l/ztzfzg">Buy</a></div>
+        </div>
+        <div class="card">
+          <h3>The Yield Operations Dashboard</h3>
+          <p>Track occupancy, rate and revenue per unit in one place.</p>
+          <div class="buy"><span class="tag">$67</span><a href="https://yieldhorizon.gumroad.com/l/zojox">Buy</a></div>
+        </div>
+        <div class="card">
+          <h3>The Turnover Standard</h3>
+          <p>A checklist system for consistent cleans and resets between stays.</p>
+          <div class="buy"><span class="tag">$67</span><a href="https://yieldhorizon.gumroad.com/l/zxzngt">Buy</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Prompt library -->
+  <section class="alt">
+    <div class="wrap">
+      <p class="eyebrow">AI prompt collections</p>
+      <h2>Put AI assistants to work on your pricing and operations.</h2>
+      <p class="intro">Ready-made prompt frameworks for tools like ChatGPT and Claude, written around the questions short-term rental operators ask every week.</p>
+      <div class="flagship">
+        <div>
+          <h3>The Full Intelligence Library</h3>
+          <p>All four collections below in one package.</p>
+        </div>
+        <div class="buy">
+          <span class="tag">$247</span>
+          <a class="btn btn-gold" href="https://yieldhorizon.gumroad.com/l/benxcd">Get the Library</a>
+        </div>
+      </div>
+      <div class="grid-4 products">
+        <div class="card">
+          <h3>The Revenue Strategist</h3>
+          <p>Prompts for rate reviews, comp sets and demand planning.</p>
+          <div class="buy"><span class="tag">$97</span><a href="https://yieldhorizon.gumroad.com/l/hdammj">Buy</a></div>
+        </div>
+        <div class="card">
+          <h3>The Brand Architect</h3>
+          <p>Prompts for listing copy, photo briefs and positioning.</p>
+          <div class="buy"><span class="tag">$67</span><a href="https://yieldhorizon.gumroad.com/l/prpank">Buy</a></div>
+        </div>
+        <div class="card">
+          <h3>The Operations Intelligence Suite</h3>
+          <p>Prompts for turnovers, vendors and day-to-day operations.</p>
+          <div class="buy"><span class="tag">$67</span><a href="https://yieldhorizon.gumroad.com/l/cxopu">Buy</a></div>
+        </div>
+        <div class="card">
+          <h3>The Experience Designer</h3>
+          <p>Prompts for guidebooks, welcome notes and guest touches.</p>
+          <div class="buy"><span class="tag">$47</span><a href="https://yieldhorizon.gumroad.com/l/ouvhvf">Buy</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Books -->
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">Published works</p>
+      <h2>The method, in book form.</h2>
+      <div class="grid-3 products">
+        <div class="card">
+          <h3>Rate Architecture</h3>
+          <p>How to structure your rates so every night is priced on purpose.</p>
+          <div class="buy"><span class="tag">$29.99 PDF</span><a href="https://yieldhorizon.gumroad.com/l/ybbinm">Buy PDF</a></div>
+          <div class="buy"><span class="tag">$9.99 Kindle</span><a href="https://www.amazon.com/dp/B0GX2ZVKH1">Amazon</a></div>
+        </div>
+        <div class="card">
+          <h3>The Yield Horizon Method</h3>
+          <p>The full pricing method behind our audits and tools.</p>
+          <div class="buy"><span class="tag">$39.99 PDF</span><a href="https://yieldhorizon.gumroad.com/l/rqggnz">Buy PDF</a></div>
+        </div>
+        <div class="card">
+          <h3>The 90-Day Yield Transformation</h3>
+          <p>A step-by-step plan for reworking your pricing over one quarter.</p>
+          <div class="buy"><span class="tag">$44.99 PDF</span><a href="https://yieldhorizon.gumroad.com/l/brbgl">Buy PDF</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Briefing -->
+  <section class="alt">
+    <div class="wrap secondary">
+      <div>
+        <p class="eyebrow">The Yield Horizon Briefing</p>
+        <h2>One pricing insight per issue, free.</h2>
+        <p class="intro">Written for short-term rental operators who would rather price on evidence than guesswork. No affiliate picks.</p>
+      </div>
+      <div class="card" style="align-self:center">
+        <h3>Subscribe to the Briefing</h3>
+        <p>Delivered by email through beehiiv. Unsubscribe at any time.</p>
+        <p style="margin-top:16px"><a class="btn btn-gold" href="https://yieldhorizonbriefing.beehiiv.com/subscribe">Subscribe</a></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-left">
+    <span class="footer-name">Yield Horizon Hospitality</span>
+    <span class="footer-tagline">Florida, serving operators nationally.</span>
+  </div>
+  <div class="footer-right">
+    <div><a href="/#audit">The Audit</a>
+      <a href="/intelligence">Intelligence</a>
+      <a href="/journal">Journal</a>
+      <a href="/about">Methodology</a>
+      <a href="mailto:john@yieldhorizonhospitality.net">Email</a></div>
+    © 2026 Yield Horizon Hospitality.
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var links = document.querySelector('.nav-links');
+    var btn = document.querySelector('.nav-hamburger');
+    btn.addEventListener('click', function () {
+      var open = links.classList.toggle('nav-open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    links.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function () { links.classList.remove('nav-open'); btn.setAttribute('aria-expanded', 'false'); });
+    });
+  })();
+</script>
+
+</body>
+</html>
